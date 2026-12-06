@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 201,
+    "term": "allocate",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To give resources or time to a particular purpose.",
+    "example": "The council plans to allocate more funding to public transport."
+  },
+  {
+    "id": 202,
+    "term": "alternative",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "A different choice that can be used instead of another.",
+    "example": "Cycling is a practical alternative to driving in my town."
+  },
+  {
+    "id": 203,
+    "term": "anticipate",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To expect that something may happen and prepare for it.",
+    "example": "Researchers anticipate a rise in demand for clean energy."
+  },
+  {
+    "id": 204,
+    "term": "approach",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "A way of dealing with a problem or task.",
+    "example": "A flexible approach can help schools meet different needs."
+  },
+  {
+    "id": 205,
+    "term": "assess",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To examine something carefully in order to judge it.",
+    "example": "The study assesses the impact of working from home."
+  },
+  {
+    "id": 206,
+    "term": "assumption",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "An idea accepted as true without sufficient proof.",
+    "example": "The report challenges the assumption that all cities grow at the same rate."
+  },
+  {
+    "id": 207,
+    "term": "accessible",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Easy to reach, enter or use.",
+    "example": "Public transport is accessible to most people in my neighborhood."
+  },
+  {
+    "id": 208,
+    "term": "barrier",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Something that makes progress or access difficult.",
+    "example": "High costs can be a barrier to higher education."
+  },
+  {
+    "id": 209,
+    "term": "capacity",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "The amount that something can hold or achieve.",
+    "example": "The new railway increased the city's transport capacity."
+  },
+  {
+    "id": 210,
+    "term": "circumstance",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "A condition or fact that affects a situation.",
+    "example": "In some circumstances, working remotely saves a great deal of time."
+  },
+  {
+    "id": 211,
+    "term": "coherent",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Clear and logically connected as a whole.",
+    "example": "A coherent argument links each point to the main claim."
+  },
+  {
+    "id": 212,
+    "term": "demographic",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A section of a population identified by shared characteristics.",
+    "example": "The survey compared spending patterns across several demographics."
+  },
+  {
+    "id": 213,
+    "term": "consequence",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "A result of an action or event.",
+    "example": "One consequence of traffic growth is poorer air quality."
+  },
+  {
+    "id": 214,
+    "term": "considerable",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Large enough in amount or degree to be important.",
+    "example": "The survey found a considerable difference between the two groups."
+  },
+  {
+    "id": 215,
+    "term": "consistent",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Remaining similar or agreeing with other evidence over time.",
+    "example": "The results were consistent across several age groups."
+  },
+  {
+    "id": 216,
+    "term": "constraint",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "A limit that restricts what can be done.",
+    "example": "Time is a major constraint for many working parents."
+  },
+  {
+    "id": 217,
+    "term": "contribute",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "To help cause or improve something.",
+    "example": "I think local volunteers contribute a lot to neighborhood life."
+  },
+  {
+    "id": 218,
+    "term": "controversial",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Causing disagreement because people hold different views.",
+    "example": "The proposal to limit private cars remains controversial."
+  },
+  {
+    "id": 219,
+    "term": "conventional",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Following established or commonly accepted practices.",
+    "example": "The experiment compared the new method with conventional teaching."
+  },
+  {
+    "id": 220,
+    "term": "convincing",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Able to make someone believe that an idea is reasonable.",
+    "example": "Her explanation was convincing because she gave a clear example."
+  },
+  {
+    "id": 221,
+    "term": "criterion",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A standard used to judge or make a decision.",
+    "example": "Cost was only one criterion used to evaluate the project."
+  },
+  {
+    "id": 222,
+    "term": "decline",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A reduction in the amount or quality of something.",
+    "example": "The graph shows a decline in coal consumption after 2010."
+  },
+  {
+    "id": 223,
+    "term": "demonstrate",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To show something clearly using evidence or an example.",
+    "example": "The figures demonstrate a steady increase in household recycling."
+  },
+  {
+    "id": 224,
+    "term": "distribution",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "The way something is shared or spread across a group or area.",
+    "example": "The map illustrates the distribution of rainfall across the region."
+  },
+  {
+    "id": 225,
+    "term": "diverse",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Including a variety of different people or things.",
+    "example": "The city has a diverse range of restaurants and cultural events."
+  },
+  {
+    "id": 226,
+    "term": "empirical",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Based on observation or experiment rather than theory alone.",
+    "example": "The researchers collected empirical evidence from field studies."
+  },
+  {
+    "id": 227,
+    "term": "enhance",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To improve the quality or value of something.",
+    "example": "Well-designed parks can enhance the quality of urban life."
+  },
+  {
+    "id": 228,
+    "term": "estimate",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "An approximate calculation based on available information.",
+    "example": "The report gives an estimate of future energy use."
+  },
+  {
+    "id": 229,
+    "term": "examine",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To study something closely in order to understand it.",
+    "example": "The paper examines two methods of reducing food waste."
+  },
+  {
+    "id": 230,
+    "term": "evidence",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Facts or information that support a conclusion.",
+    "example": "The author provides evidence for the proposed policy."
+  },
+  {
+    "id": 231,
+    "term": "feasible",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Possible to do successfully in the circumstances.",
+    "example": "A smaller trial may be more feasible within the available budget."
+  },
+  {
+    "id": 232,
+    "term": "fluctuate",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To rise and fall rather than remain at one level.",
+    "example": "Visitor numbers fluctuated throughout the year."
+  },
+  {
+    "id": 233,
+    "term": "framework",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A basic structure used to organize ideas or activities.",
+    "example": "The authors developed a framework for comparing education systems."
+  },
+  {
+    "id": 234,
+    "term": "impact",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "A significant effect that one thing has on another.",
+    "example": "The essay examines the impact of noise on learning."
+  },
+  {
+    "id": 235,
+    "term": "inequality",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "An unfair difference in opportunities or resources.",
+    "example": "Access to childcare can help reduce inequality at work."
+  },
+  {
+    "id": 236,
+    "term": "infrastructure",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "The basic physical systems that support a society.",
+    "example": "The region invested in infrastructure such as roads and water supply."
+  },
+  {
+    "id": 237,
+    "term": "interpret",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To explain the meaning of information or evidence.",
+    "example": "Readers may interpret the same graph in different ways."
+  },
+  {
+    "id": 238,
+    "term": "maintain",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "To keep something in a particular condition or state.",
+    "example": "I try to maintain a regular sleep schedule during the week."
+  },
+  {
+    "id": 239,
+    "term": "measure",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "An action taken to achieve a particular aim.",
+    "example": "A useful measure would be to improve bus services."
+  },
+  {
+    "id": 240,
+    "term": "notable",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Important or unusual enough to deserve attention.",
+    "example": "A notable change occurred in the final year of the survey."
+  },
+  {
+    "id": 241,
+    "term": "outcome",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "The final result of a process or activity.",
+    "example": "The outcome of the project depended on local participation."
+  },
+  {
+    "id": 242,
+    "term": "perspective",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "A particular way of thinking about a situation.",
+    "example": "Traveling can offer a different perspective on everyday habits."
+  },
+  {
+    "id": 243,
+    "term": "priority",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Something considered more important than other things.",
+    "example": "For me, a short journey to work is a priority."
+  },
+  {
+    "id": 244,
+    "term": "proportion",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A part of a total amount considered in relation to the whole.",
+    "example": "A larger proportion of households owned a computer in 2020."
+  },
+  {
+    "id": 245,
+    "term": "relevant",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Directly connected to the subject being discussed.",
+    "example": "Each paragraph should include relevant evidence."
+  },
+  {
+    "id": 246,
+    "term": "resilience",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "The ability to recover or adapt after difficulties.",
+    "example": "Learning to live in a new place helped me develop resilience."
+  },
+  {
+    "id": 247,
+    "term": "significant",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Large or important enough to be worth attention.",
+    "example": "The researchers observed a significant difference between the groups."
+  },
+  {
+    "id": 248,
+    "term": "sustainable",
+    "kind": "word",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Able to continue over time without exhausting resources or causing lasting harm.",
+    "example": "Cities need sustainable ways to manage water supplies."
+  },
+  {
+    "id": 249,
+    "term": "tendency",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A general pattern in how people or things behave.",
+    "example": "The survey revealed a tendency to shop online more frequently."
+  },
+  {
+    "id": 250,
+    "term": "underlying",
+    "kind": "word",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "Existing beneath the surface and helping to explain something.",
+    "example": "The article explores the underlying causes of migration."
+  },
+  {
+    "id": 251,
+    "term": "a key factor",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "An important influence on a result or situation.",
+    "example": "A key factor in student success is access to useful feedback."
+  },
+  {
+    "id": 252,
+    "term": "a growing number of",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "An increasing quantity of people or things.",
+    "example": "A growing number of commuters use bicycles to reach work."
+  },
+  {
+    "id": 253,
+    "term": "a wide range of",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Many different types of something.",
+    "example": "My neighborhood offers a wide range of activities for young people."
+  },
+  {
+    "id": 254,
+    "term": "as a consequence",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to introduce a result of a previous event.",
+    "example": "The road was closed; as a consequence, journey times increased."
+  },
+  {
+    "id": 255,
+    "term": "as far as I am concerned",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to introduce a personal opinion.",
+    "example": "As far as I am concerned, libraries should remain free to use."
+  },
+  {
+    "id": 256,
+    "term": "at the same time",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to introduce another point that also matters.",
+    "example": "Public transport is convenient; at the same time, it needs to be affordable."
+  },
+  {
+    "id": 257,
+    "term": "be associated with",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To be connected with something, without necessarily causing it.",
+    "example": "Longer commutes are often associated with higher transport costs."
+  },
+  {
+    "id": 258,
+    "term": "be beneficial to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To have a helpful effect on someone or something.",
+    "example": "Regular exercise can be beneficial to mental health."
+  },
+  {
+    "id": 259,
+    "term": "be exposed to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To come into contact with something.",
+    "example": "Children may be exposed to several languages at school."
+  },
+  {
+    "id": 260,
+    "term": "bear responsibility for",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To have a duty to answer for or take care of something.",
+    "example": "Governments bear responsibility for maintaining essential public services."
+  },
+  {
+    "id": 261,
+    "term": "by comparison",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to point out a difference between two things.",
+    "example": "The first area grew rapidly; by comparison, the second changed little."
+  },
+  {
+    "id": 262,
+    "term": "carry out research",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To conduct a systematic investigation into a question.",
+    "example": "The university will carry out research into air pollution."
+  },
+  {
+    "id": 263,
+    "term": "contribute to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To play a part in causing or producing a result.",
+    "example": "Safer cycle routes can contribute to cleaner urban air."
+  },
+  {
+    "id": 264,
+    "term": "draw a conclusion",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To reach a judgment based on available information.",
+    "example": "It is difficult to draw a conclusion from a single interview."
+  },
+  {
+    "id": 265,
+    "term": "face a challenge",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "To have to deal with a difficult situation.",
+    "example": "Small businesses face a challenge when local rents rise."
+  },
+  {
+    "id": 266,
+    "term": "to illustrate the point",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to introduce an example that makes an idea clearer.",
+    "example": "To illustrate the point, I now walk to the shops instead of driving."
+  },
+  {
+    "id": 267,
+    "term": "from my perspective",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to introduce an opinion based on personal experience.",
+    "example": "From my perspective, a quiet workplace makes it easier to concentrate."
+  },
+  {
+    "id": 268,
+    "term": "give rise to",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To cause a situation or problem to develop.",
+    "example": "Rapid growth can give rise to pressure on housing."
+  },
+  {
+    "id": 269,
+    "term": "have access to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To be able to obtain or use something.",
+    "example": "All residents should have access to reliable public transport."
+  },
+  {
+    "id": 270,
+    "term": "have an impact on",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To have an effect on someone or something.",
+    "example": "Long working hours can have an impact on family life."
+  },
+  {
+    "id": 271,
+    "term": "in addition to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to mention something alongside another thing.",
+    "example": "In addition to saving time, online services can reduce travel costs."
+  },
+  {
+    "id": 272,
+    "term": "in contrast to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to show a clear difference between two things.",
+    "example": "In contrast to the first group, the second group worked remotely."
+  },
+  {
+    "id": 273,
+    "term": "in my experience",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to introduce a point based on what one has personally encountered.",
+    "example": "In my experience, studying with a partner makes practice more enjoyable."
+  },
+  {
+    "id": 274,
+    "term": "in other words",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to explain the same idea in a different way.",
+    "example": "I prefer flexible hours; in other words, I like choosing when to work."
+  },
+  {
+    "id": 275,
+    "term": "more specifically",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Used to introduce a more precise detail.",
+    "example": "I enjoy outdoor activities; more specifically, I go hiking most weekends."
+  },
+  {
+    "id": 276,
+    "term": "in response to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "As a reaction to a particular event or situation.",
+    "example": "The city introduced new routes in response to public demand."
+  },
+  {
+    "id": 277,
+    "term": "in terms of",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to specify the aspect being discussed.",
+    "example": "In terms of cost, the two options are similar."
+  },
+  {
+    "id": 278,
+    "term": "in the long term",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Over a long period into the future.",
+    "example": "In the long term, investment in education can benefit communities."
+  },
+  {
+    "id": 279,
+    "term": "it is worth considering",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to suggest that an issue deserves attention.",
+    "example": "It is worth considering how the change would affect rural residents."
+  },
+  {
+    "id": 280,
+    "term": "lead to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To cause a particular result.",
+    "example": "Poor planning can lead to unnecessary waste."
+  },
+  {
+    "id": 281,
+    "term": "make a distinction",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To recognize or explain a difference between things.",
+    "example": "The article makes a distinction between access and actual use."
+  },
+  {
+    "id": 282,
+    "term": "meet the needs of",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To provide what a particular group requires.",
+    "example": "Public services should meet the needs of different age groups."
+  },
+  {
+    "id": 283,
+    "term": "on balance",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to give a conclusion after considering different sides.",
+    "example": "On balance, the benefits of the scheme appear to outweigh its costs."
+  },
+  {
+    "id": 284,
+    "term": "a potential drawback",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "A possible disadvantage of a plan or situation.",
+    "example": "A potential drawback of remote work is reduced face-to-face contact."
+  },
+  {
+    "id": 285,
+    "term": "a notable advantage",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "An important benefit that deserves attention.",
+    "example": "A notable advantage of online courses is their flexibility."
+  },
+  {
+    "id": 286,
+    "term": "play a role in",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To have an influence on a process or result.",
+    "example": "Schools play a role in helping children develop healthy habits."
+  },
+  {
+    "id": 287,
+    "term": "point out that",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "To draw attention to a particular fact or idea.",
+    "example": "The author points out that the sample was relatively small."
+  },
+  {
+    "id": 288,
+    "term": "raise awareness of",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To help more people understand or notice an issue.",
+    "example": "The campaign aims to raise awareness of food waste."
+  },
+  {
+    "id": 289,
+    "term": "reach a compromise",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "To agree by having each side accept less than it originally wanted.",
+    "example": "We reached a compromise about where to go on holiday."
+  },
+  {
+    "id": 290,
+    "term": "reduce the risk of",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To make an unwanted event less likely.",
+    "example": "Better lighting may reduce the risk of accidents at night."
+  },
+  {
+    "id": 291,
+    "term": "take into account",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "To consider something when making a decision.",
+    "example": "The plan should take into account the needs of older residents."
+  },
+  {
+    "id": 292,
+    "term": "tend to",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "To usually behave or happen in a particular way.",
+    "example": "I tend to listen to podcasts while I travel."
+  },
+  {
+    "id": 293,
+    "term": "the main reason",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "The most important cause of something.",
+    "example": "The main reason I use the train is that parking is expensive."
+  },
+  {
+    "id": 294,
+    "term": "to a certain extent",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Partly, but not completely.",
+    "example": "To a certain extent, technology has made remote work more accessible."
+  },
+  {
+    "id": 295,
+    "term": "to some extent",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "Partly, although not entirely.",
+    "example": "I agree to some extent, but cost is also important."
+  },
+  {
+    "id": 296,
+    "term": "with regard to",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to indicate the subject being discussed.",
+    "example": "With regard to transport, the survey showed a preference for buses."
+  },
+  {
+    "id": 297,
+    "term": "over the course of a decade",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "During a period of ten years.",
+    "example": "The population doubled over the course of a decade."
+  },
+  {
+    "id": 298,
+    "term": "would be likely to",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to describe a probable result in an imagined situation.",
+    "example": "Lower ticket prices would be likely to encourage more passengers."
+  },
+  {
+    "id": 299,
+    "term": "weigh the benefits",
+    "kind": "phrase",
+    "level": "C1",
+    "topic": "ielts",
+    "skills": [
+      "speaking"
+    ],
+    "definition": "To consider the advantages carefully before deciding.",
+    "example": "Before moving, I would weigh the benefits of living closer to work."
+  },
+  {
+    "id": 300,
+    "term": "there is a need for",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "ielts",
+    "skills": [
+      "writing"
+    ],
+    "definition": "Used to state that something is necessary.",
+    "example": "There is a need for clearer information about recycling."
+  }
+]

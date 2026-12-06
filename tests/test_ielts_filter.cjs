@@ -1,0 +1,22 @@
+const fs = require('fs'), vm = require('vm'), assert = require('assert');
+const Practice = require('../app/static/practice.js'), nodes = {};
+function node(id) { return nodes[id] ||= {value:'',textContent:'',innerHTML:'',hidden:false,disabled:false,dataset:{},classList:{toggle(){}},setAttribute(){},addEventListener(){},focus(){}}; }
+const levels = ['all','A2','B1','B2','C1'].map(level => ({dataset:{level},disabled:false,classList:{toggle(){}},setAttribute(){}}));
+let storage = '';
+const context = {Practice, document:{getElementById:node,querySelectorAll:s=>s==='#levelFilters button'?levels:[],querySelector:()=>node('image')}, window:{sessionStorage:{setItem(k,v){storage=v},getItem(){return storage}}}, console};
+vm.createContext(context);
+vm.runInContext(fs.readFileSync('app/static/app.js','utf8').replace('\nstart();',''),context);
+vm.runInContext(`items=[{id:201,term:'one',definition:'d',example:'e',level:'B2',kind:'word',topic:'ielts',skills:['speaking']},{id:202,term:'two',definition:'d',example:'e',level:'C1',kind:'phrase',topic:'ielts',skills:['writing']},{id:1,term:'three',definition:'d',example:'e',level:'A2',kind:'word',topic:'it'}];level='A2';`,context);
+node('topicFilter').onchange({target:{value:'ielts'}});
+assert.equal(vm.runInContext('level',context),'all'); assert.equal(node('ieltsSkillGroup').hidden,false);
+assert.equal(levels[1].disabled,true); assert.equal(levels[2].disabled,true);
+node('ieltsSkill').onchange({target:{value:'writing'}});
+assert.equal(vm.runInContext('matching().length',context),1);
+assert.equal(vm.runInContext('matching()[0].id',context),202);
+node('practiceMode').value='write'; vm.runInContext('saveStudyContext()',context);
+vm.runInContext("topic='all';skill='all';restoreStudyContext()",context);
+assert.equal(vm.runInContext('topic',context),'ielts'); assert.equal(vm.runInContext('skill',context),'writing');
+node('topicFilter').onchange({target:{value:'it'}});
+assert.equal(node('ieltsSkillGroup').hidden,true); assert.equal(levels[1].disabled,false);
+assert.equal(vm.runInContext('matching()[0].id',context),1);
+console.log('IELTS topic, skill intersection, level restrictions and restoration passed');

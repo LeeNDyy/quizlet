@@ -1,0 +1,1559 @@
+[
+  {
+    "id": 28,
+    "term": "account",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A personal profile used to access a service.",
+    "example": "I created an account for the learning app."
+  },
+  {
+    "id": 29,
+    "term": "app",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A program designed to help a user do a task.",
+    "example": "The app tracks my daily reading."
+  },
+  {
+    "id": 30,
+    "term": "browser",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A program used to visit websites.",
+    "example": "Open the page in your browser."
+  },
+  {
+    "id": 31,
+    "term": "button",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A control that performs an action when selected.",
+    "example": "Press the button to save your work."
+  },
+  {
+    "id": 32,
+    "term": "code",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Instructions written for a computer to follow.",
+    "example": "Her code checks the user's answer."
+  },
+  {
+    "id": 33,
+    "term": "file",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A named collection of data stored on a device.",
+    "example": "I saved the file on my laptop."
+  },
+  {
+    "id": 34,
+    "term": "folder",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A place used to organize files.",
+    "example": "Put the photos in a separate folder."
+  },
+  {
+    "id": 35,
+    "term": "link",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A reference that opens another page or resource.",
+    "example": "Click the link to read the guide."
+  },
+  {
+    "id": 36,
+    "term": "server",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "A computer or program that provides a service to others.",
+    "example": "The server sends the page to your browser."
+  },
+  {
+    "id": 37,
+    "term": "software",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Programs and instructions used by a computer.",
+    "example": "The new software makes editing easier."
+  },
+  {
+    "id": 38,
+    "term": "update",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A newer version that changes or improves something.",
+    "example": "The update fixed a display problem."
+  },
+  {
+    "id": 39,
+    "term": "user",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A person who uses a system or product.",
+    "example": "Each user can save a favorite card."
+  },
+  {
+    "id": 40,
+    "term": "backup",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "An extra copy kept in case the original is lost.",
+    "example": "Keep a backup of your important files."
+  },
+  {
+    "id": 41,
+    "term": "cloud",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Remote computing services accessed over a network.",
+    "example": "The team stores shared documents in the cloud."
+  },
+  {
+    "id": 42,
+    "term": "connection",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A link that allows devices or services to communicate.",
+    "example": "My connection dropped during the call."
+  },
+  {
+    "id": 43,
+    "term": "database",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "An organized collection of stored information.",
+    "example": "The database contains the saved cards."
+  },
+  {
+    "id": 44,
+    "term": "device",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A piece of equipment made for a particular purpose.",
+    "example": "This device connects to the internet."
+  },
+  {
+    "id": 45,
+    "term": "download",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A file received from another computer or service.",
+    "example": "The download took only a minute."
+  },
+  {
+    "id": 46,
+    "term": "error",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A problem that prevents a system from working as intended.",
+    "example": "The error appeared after I entered the date."
+  },
+  {
+    "id": 47,
+    "term": "feature",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A function or useful part of a product.",
+    "example": "The search feature helps me find a card."
+  },
+  {
+    "id": 48,
+    "term": "interface",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "The part of a system that a person interacts with.",
+    "example": "The interface has a clear menu."
+  },
+  {
+    "id": 49,
+    "term": "keyboard",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A set of keys used to enter text or commands.",
+    "example": "My keyboard has a quiet space bar."
+  },
+  {
+    "id": 50,
+    "term": "login",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "The process of entering an account.",
+    "example": "The login failed because the password was wrong."
+  },
+  {
+    "id": 51,
+    "term": "message",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Information sent from one person or system to another.",
+    "example": "A message appeared when the file was saved."
+  },
+  {
+    "id": 52,
+    "term": "monitor",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A screen that displays information from a computer.",
+    "example": "The chart looks clearer on a larger monitor."
+  },
+  {
+    "id": 53,
+    "term": "permission",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "The right to use or change a resource.",
+    "example": "The app needs permission to open the file."
+  },
+  {
+    "id": 54,
+    "term": "profile",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A collection of information and settings for a user.",
+    "example": "I changed the language in my profile."
+  },
+  {
+    "id": 55,
+    "term": "search",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "An act of looking for information using a system.",
+    "example": "The search returned three useful results."
+  },
+  {
+    "id": 56,
+    "term": "setting",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "An option that controls how something works.",
+    "example": "Change the setting to make the text larger."
+  },
+  {
+    "id": 57,
+    "term": "storage",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A place or system used to keep data.",
+    "example": "The photos take up a lot of storage."
+  },
+  {
+    "id": 58,
+    "term": "task",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A piece of work that needs to be done.",
+    "example": "The background task copies the files."
+  },
+  {
+    "id": 59,
+    "term": "test",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A check used to see whether something works.",
+    "example": "The test found a problem with the form."
+  },
+  {
+    "id": 60,
+    "term": "version",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "A particular form or release of something.",
+    "example": "This version has a simpler menu."
+  },
+  {
+    "id": 61,
+    "term": "website",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A collection of related pages available online.",
+    "example": "The website explains how to join the class."
+  },
+  {
+    "id": 62,
+    "term": "workspace",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A place where work and its materials are organized.",
+    "example": "Our shared workspace contains the project notes."
+  },
+  {
+    "id": 63,
+    "term": "access",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "The ability or right to use something.",
+    "example": "Only the team has access to the document."
+  },
+  {
+    "id": 64,
+    "term": "algorithm",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "A set of steps used to solve a problem.",
+    "example": "The algorithm sorts the cards by date."
+  },
+  {
+    "id": 65,
+    "term": "cache",
+    "kind": "word",
+    "level": "B2",
+    "topic": "it",
+    "definition": "A temporary store that helps retrieve data faster.",
+    "example": "The browser kept an old image in its cache."
+  },
+  {
+    "id": 66,
+    "term": "data",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Information that can be stored or processed.",
+    "example": "The chart shows data from last month."
+  },
+  {
+    "id": 67,
+    "term": "request",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A message asking a service to perform an action.",
+    "example": "The server received a request for the image."
+  },
+  {
+    "id": 68,
+    "term": "response",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A message sent back after a request.",
+    "example": "The response contained the requested file."
+  },
+  {
+    "id": 69,
+    "term": "screen",
+    "kind": "word",
+    "level": "A2",
+    "topic": "it",
+    "definition": "A surface that displays visual information.",
+    "example": "The card fills most of the screen."
+  },
+  {
+    "id": 70,
+    "term": "template",
+    "kind": "word",
+    "level": "B1",
+    "topic": "it",
+    "definition": "A prepared pattern used as a starting point.",
+    "example": "We used a template for the report."
+  },
+  {
+    "id": 71,
+    "term": "appointment",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "An arrangement to meet someone at a particular time.",
+    "example": "My appointment is at three on Tuesday."
+  },
+  {
+    "id": 72,
+    "term": "area",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A particular part of a place.",
+    "example": "There is a quiet area near the window."
+  },
+  {
+    "id": 73,
+    "term": "arrival",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "The act of reaching a place.",
+    "example": "We waited for her arrival at the station."
+  },
+  {
+    "id": 74,
+    "term": "benefit",
+    "kind": "word",
+    "level": "B2",
+    "topic": "everyday",
+    "definition": "A helpful result or advantage.",
+    "example": "One benefit of walking is fresh air."
+  },
+  {
+    "id": 75,
+    "term": "choice",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "An act of selecting between possibilities.",
+    "example": "You have a choice of two seats."
+  },
+  {
+    "id": 76,
+    "term": "conversation",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "An exchange of spoken thoughts between people.",
+    "example": "We had a long conversation over coffee."
+  },
+  {
+    "id": 77,
+    "term": "decision",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A choice made after thinking about options.",
+    "example": "It was a difficult decision to make."
+  },
+  {
+    "id": 78,
+    "term": "delay",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A period of waiting that makes something late.",
+    "example": "A train delay changed our plans."
+  },
+  {
+    "id": 79,
+    "term": "detail",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A small part of a larger thing.",
+    "example": "She noticed a detail in the picture."
+  },
+  {
+    "id": 80,
+    "term": "effort",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "Physical or mental energy used to do something.",
+    "example": "Learning a language takes regular effort."
+  },
+  {
+    "id": 81,
+    "term": "event",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Something organized that happens at a particular time.",
+    "example": "The event starts at six tonight."
+  },
+  {
+    "id": 82,
+    "term": "experience",
+    "kind": "word",
+    "level": "B2",
+    "topic": "everyday",
+    "definition": "Something that happens to someone or is done by them.",
+    "example": "The trip was a memorable experience."
+  },
+  {
+    "id": 83,
+    "term": "feedback",
+    "kind": "word",
+    "level": "B2",
+    "topic": "everyday",
+    "definition": "Comments intended to help someone improve.",
+    "example": "Thanks for your feedback on my draft."
+  },
+  {
+    "id": 84,
+    "term": "goal",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "Something a person hopes to achieve.",
+    "example": "My goal is to read every day."
+  },
+  {
+    "id": 85,
+    "term": "habit",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Something a person does regularly.",
+    "example": "Reading before bed became a habit."
+  },
+  {
+    "id": 86,
+    "term": "journey",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "An act of traveling from one place to another.",
+    "example": "The journey took about two hours."
+  },
+  {
+    "id": 87,
+    "term": "meeting",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "An occasion when people gather to discuss something.",
+    "example": "Our meeting begins after lunch."
+  },
+  {
+    "id": 88,
+    "term": "mistake",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "Something done incorrectly.",
+    "example": "I made a mistake in the address."
+  },
+  {
+    "id": 89,
+    "term": "neighbor",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A person who lives near another person.",
+    "example": "Our neighbor brought us some tomatoes."
+  },
+  {
+    "id": 90,
+    "term": "opinion",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "What someone thinks about a subject.",
+    "example": "In my opinion the first option is easier."
+  },
+  {
+    "id": 91,
+    "term": "opportunity",
+    "kind": "word",
+    "level": "B2",
+    "topic": "everyday",
+    "definition": "A chance to do something useful or enjoyable.",
+    "example": "The course gave her an opportunity to practise."
+  },
+  {
+    "id": 92,
+    "term": "option",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "One of the things available to choose.",
+    "example": "Taking the bus is another option."
+  },
+  {
+    "id": 93,
+    "term": "plan",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A set of things someone intends to do.",
+    "example": "Our plan is to leave early tomorrow."
+  },
+  {
+    "id": 94,
+    "term": "progress",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "Movement toward a goal or a better state.",
+    "example": "You have made progress with your pronunciation."
+  },
+  {
+    "id": 95,
+    "term": "question",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Words used to ask for information.",
+    "example": "I have a question about the schedule."
+  },
+  {
+    "id": 96,
+    "term": "reason",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A cause or explanation for something.",
+    "example": "The weather was the reason for the delay."
+  },
+  {
+    "id": 97,
+    "term": "reply",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "An answer to a message or question.",
+    "example": "I sent a reply this morning."
+  },
+  {
+    "id": 98,
+    "term": "favor",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A helpful act done for someone.",
+    "example": "Could you do me a favor and open the window?"
+  },
+  {
+    "id": 99,
+    "term": "routine",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A regular way of doing things.",
+    "example": "A short walk is part of my morning routine."
+  },
+  {
+    "id": 100,
+    "term": "schedule",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A plan showing when things will happen.",
+    "example": "The schedule changed on Friday."
+  },
+  {
+    "id": 101,
+    "term": "solution",
+    "kind": "word",
+    "level": "B2",
+    "topic": "everyday",
+    "definition": "A way to solve a problem.",
+    "example": "They found a simple solution together."
+  },
+  {
+    "id": 102,
+    "term": "suggestion",
+    "kind": "word",
+    "level": "B2",
+    "topic": "everyday",
+    "definition": "An idea offered for someone to consider.",
+    "example": "Your suggestion saved us some time."
+  },
+  {
+    "id": 103,
+    "term": "support",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "Help given to someone who needs it.",
+    "example": "Her friends offered support during the move."
+  },
+  {
+    "id": 104,
+    "term": "surprise",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "Something unexpected that causes a reaction.",
+    "example": "The flowers were a lovely surprise."
+  },
+  {
+    "id": 105,
+    "term": "ticket",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A document that gives someone the right to travel or enter.",
+    "example": "I bought a ticket for the evening train."
+  },
+  {
+    "id": 106,
+    "term": "timeout",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A short break from an activity.",
+    "example": "We took a timeout after the long discussion."
+  },
+  {
+    "id": 107,
+    "term": "travel",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "The activity of going from one place to another.",
+    "example": "Travel can teach you about other cultures."
+  },
+  {
+    "id": 108,
+    "term": "weather",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "The conditions outside, such as rain or sunshine.",
+    "example": "The weather is warmer today."
+  },
+  {
+    "id": 109,
+    "term": "weekend",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Saturday and Sunday, often treated as a rest period.",
+    "example": "We are visiting friends this weekend."
+  },
+  {
+    "id": 110,
+    "term": "welcome",
+    "kind": "word",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A friendly greeting offered to someone arriving.",
+    "example": "They gave us a warm welcome."
+  },
+  {
+    "id": 111,
+    "term": "wish",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A hope or desire for something.",
+    "example": "Her wish was to see the sea again."
+  },
+  {
+    "id": 112,
+    "term": "worry",
+    "kind": "word",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A thought about something that may cause trouble.",
+    "example": "Money was his main worry at the time."
+  },
+  {
+    "id": 113,
+    "term": "log in",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Enter an account using the required credentials.",
+    "example": "Log in to see your saved words."
+  },
+  {
+    "id": 114,
+    "term": "log out",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Leave an account on a device or service.",
+    "example": "Log out when you finish using the shared computer."
+  },
+  {
+    "id": 115,
+    "term": "sign up",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Create an account or register for a service.",
+    "example": "Sign up to receive the class schedule."
+  },
+  {
+    "id": 116,
+    "term": "set up",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Prepare a system or device so it is ready to use.",
+    "example": "We set up the printer this morning."
+  },
+  {
+    "id": 117,
+    "term": "shut down",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Turn off a computer or system in an orderly way.",
+    "example": "Shut down the laptop before packing it."
+  },
+  {
+    "id": 118,
+    "term": "turn on",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Start a device by using its power control.",
+    "example": "Turn on the monitor to see the screen."
+  },
+  {
+    "id": 119,
+    "term": "turn off",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Stop a device by using its power control.",
+    "example": "Please turn off the microphone after the call."
+  },
+  {
+    "id": 120,
+    "term": "plug in",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Connect a device to a power source or another device.",
+    "example": "Plug in the charger before the battery runs out."
+  },
+  {
+    "id": 121,
+    "term": "scroll down",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Move the visible page toward content below.",
+    "example": "Scroll down to find the next section."
+  },
+  {
+    "id": 122,
+    "term": "scroll up",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Move the visible page toward content above.",
+    "example": "Scroll up to read the title again."
+  },
+  {
+    "id": 123,
+    "term": "zoom in",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Make part of an image or page appear larger.",
+    "example": "Zoom in to see the small text."
+  },
+  {
+    "id": 124,
+    "term": "zoom out",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Make more of an image or page visible at a smaller size.",
+    "example": "Zoom out to see the whole diagram."
+  },
+  {
+    "id": 125,
+    "term": "click on",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Select something with a mouse or similar control.",
+    "example": "Click on the image to open it."
+  },
+  {
+    "id": 126,
+    "term": "type in",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Enter text using a keyboard.",
+    "example": "Type in your name before continuing."
+  },
+  {
+    "id": 127,
+    "term": "check for updates",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Look for newer versions of software.",
+    "example": "Check for updates before starting the project."
+  },
+  {
+    "id": 128,
+    "term": "reset a password",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Create a new password to replace an old one.",
+    "example": "I had to reset a password after forgetting it."
+  },
+  {
+    "id": 129,
+    "term": "create an account",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Register a personal profile for a service.",
+    "example": "Create an account to keep your preferences."
+  },
+  {
+    "id": 130,
+    "term": "save a file",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Store a named set of data for later use.",
+    "example": "Save a file before closing the editor."
+  },
+  {
+    "id": 131,
+    "term": "open a file",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Make a stored file available to view or edit.",
+    "example": "Open a file from the project folder."
+  },
+  {
+    "id": 132,
+    "term": "share a screen",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Show the contents of your screen to others remotely.",
+    "example": "Share a screen so we can see the diagram."
+  },
+  {
+    "id": 133,
+    "term": "join a call",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Connect to an online voice or video conversation.",
+    "example": "Join a call using the meeting link."
+  },
+  {
+    "id": 134,
+    "term": "mute the microphone",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Stop your microphone from sending sound.",
+    "example": "Mute the microphone when you are not speaking."
+  },
+  {
+    "id": 135,
+    "term": "connect to Wi-Fi",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Join a wireless network.",
+    "example": "Connect to Wi-Fi before downloading the file."
+  },
+  {
+    "id": 136,
+    "term": "restart the app",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Close an app and open it again.",
+    "example": "Restart the app if the page stops responding."
+  },
+  {
+    "id": 137,
+    "term": "clear the cache",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Remove temporarily stored copies of data.",
+    "example": "Clear the cache if the browser shows an old page."
+  },
+  {
+    "id": 138,
+    "term": "copy and paste",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Duplicate content and insert it elsewhere.",
+    "example": "Copy and paste the address into your browser."
+  },
+  {
+    "id": 139,
+    "term": "open a tab",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Create another viewing area in a browser.",
+    "example": "Open a tab for the documentation."
+  },
+  {
+    "id": 140,
+    "term": "close a window",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "it",
+    "definition": "Remove an open window from the screen.",
+    "example": "Close a window after saving your work."
+  },
+  {
+    "id": 141,
+    "term": "run a test",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Execute a check of how something works.",
+    "example": "Run a test before publishing the change."
+  },
+  {
+    "id": 142,
+    "term": "fix a bug",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Correct a problem in software.",
+    "example": "The team will fix a bug in the search form."
+  },
+  {
+    "id": 143,
+    "term": "write code",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Create instructions in a programming language.",
+    "example": "We write code to automate the task."
+  },
+  {
+    "id": 144,
+    "term": "review code",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Examine code to find issues or suggest improvements.",
+    "example": "Please review code before it is merged."
+  },
+  {
+    "id": 145,
+    "term": "make a change",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Alter part of a system or document.",
+    "example": "Make a change and save the document."
+  },
+  {
+    "id": 146,
+    "term": "track an issue",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Record and follow the progress of a problem.",
+    "example": "We track an issue until it is resolved."
+  },
+  {
+    "id": 147,
+    "term": "load a page",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Retrieve and display a web page.",
+    "example": "The browser took a moment to load a page."
+  },
+  {
+    "id": 148,
+    "term": "refresh the page",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Ask the browser to load the page again.",
+    "example": "Refresh the page to see the latest update."
+  },
+  {
+    "id": 149,
+    "term": "send a request",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Ask another system to perform an action.",
+    "example": "The app will send a request for the image."
+  },
+  {
+    "id": 150,
+    "term": "receive a response",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Get an answer from a system after a request.",
+    "example": "The client should receive a response shortly."
+  },
+  {
+    "id": 151,
+    "term": "store data",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Keep information for later use.",
+    "example": "The app can store data on the device."
+  },
+  {
+    "id": 152,
+    "term": "recover a file",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Get back a file that was lost or removed.",
+    "example": "We used the backup to recover a file."
+  },
+  {
+    "id": 153,
+    "term": "check the logs",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Read recorded system events to investigate behavior.",
+    "example": "Check the logs to find the cause of the error."
+  },
+  {
+    "id": 154,
+    "term": "share a link",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Send an address that opens a resource.",
+    "example": "Share a link to the meeting notes."
+  },
+  {
+    "id": 155,
+    "term": "update the app",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "it",
+    "definition": "Install a newer version of an application.",
+    "example": "Update the app to get the latest fixes."
+  },
+  {
+    "id": 156,
+    "term": "protect an account",
+    "kind": "phrase",
+    "level": "B2",
+    "topic": "it",
+    "definition": "Take steps to prevent unauthorized access to a profile.",
+    "example": "A strong password helps protect an account."
+  },
+  {
+    "id": 157,
+    "term": "how are you",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A greeting that asks about someone's well-being.",
+    "example": "Hi, how are you today?"
+  },
+  {
+    "id": 158,
+    "term": "I'm fine",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A simple way to say that you are well.",
+    "example": "I'm fine, thanks for asking."
+  },
+  {
+    "id": 159,
+    "term": "see you later",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A casual goodbye when you expect to meet again.",
+    "example": "See you later, and enjoy your lunch!"
+  },
+  {
+    "id": 160,
+    "term": "nice to meet you",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A polite greeting when meeting someone for the first time.",
+    "example": "Nice to meet you, Maya."
+  },
+  {
+    "id": 161,
+    "term": "excuse me",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A polite phrase used to get attention or apologize.",
+    "example": "Excuse me, is this seat taken?"
+  },
+  {
+    "id": 162,
+    "term": "thank you",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Words used to express appreciation.",
+    "example": "Thank you for helping with the bags."
+  },
+  {
+    "id": 163,
+    "term": "you're welcome",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A polite reply to someone's thanks.",
+    "example": "You're welcome; I'm glad I could help."
+  },
+  {
+    "id": 164,
+    "term": "I'm sorry",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Words used to apologize or express sympathy.",
+    "example": "I'm sorry I missed your call."
+  },
+  {
+    "id": 165,
+    "term": "come in",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "An invitation to enter a place.",
+    "example": "Come in and have a seat."
+  },
+  {
+    "id": 166,
+    "term": "sit down",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Take a seat.",
+    "example": "Please sit down while you wait."
+  },
+  {
+    "id": 167,
+    "term": "stand up",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Move from sitting to a standing position.",
+    "example": "Everyone had to stand up for the photo."
+  },
+  {
+    "id": 168,
+    "term": "hurry up",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Do something more quickly.",
+    "example": "Hurry up or we will miss the bus."
+  },
+  {
+    "id": 169,
+    "term": "slow down",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Move or do something less quickly.",
+    "example": "Please slow down; I am taking notes."
+  },
+  {
+    "id": 170,
+    "term": "wait a moment",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Pause for a short time.",
+    "example": "Wait a moment while I check the address."
+  },
+  {
+    "id": 171,
+    "term": "I'm not sure",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A way to say that you do not know or have not decided.",
+    "example": "I'm not sure which train to take."
+  },
+  {
+    "id": 172,
+    "term": "I don't know",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A direct way to say that you lack the information.",
+    "example": "I don't know where the keys are."
+  },
+  {
+    "id": 173,
+    "term": "of course",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A phrase used to agree readily or say something is expected.",
+    "example": "Of course you can borrow my pen."
+  },
+  {
+    "id": 174,
+    "term": "that's okay",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A way to say a situation or mistake is acceptable.",
+    "example": "That's okay; we can try again tomorrow."
+  },
+  {
+    "id": 175,
+    "term": "it depends",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A way to say that an answer changes with the situation.",
+    "example": "It depends on how much time we have."
+  },
+  {
+    "id": 176,
+    "term": "I agree",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A way to say that you share someone's view.",
+    "example": "I agree that the room needs more light."
+  },
+  {
+    "id": 177,
+    "term": "I disagree",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A way to say that you have a different view.",
+    "example": "I disagree, but I understand your point."
+  },
+  {
+    "id": 178,
+    "term": "what do you mean",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A question asking someone to explain their words.",
+    "example": "What do you mean by the last sentence?"
+  },
+  {
+    "id": 179,
+    "term": "can you help me",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A polite request for assistance.",
+    "example": "Can you help me carry this box?"
+  },
+  {
+    "id": 180,
+    "term": "I need help",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A statement that assistance is needed.",
+    "example": "I need help finding the right platform."
+  },
+  {
+    "id": 181,
+    "term": "I'm ready",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A statement that you are prepared to begin.",
+    "example": "I'm ready whenever you are."
+  },
+  {
+    "id": 182,
+    "term": "I'm hungry",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A statement that you want food.",
+    "example": "I'm hungry; shall we make lunch?"
+  },
+  {
+    "id": 183,
+    "term": "I'm tired",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A statement that you need rest.",
+    "example": "I'm tired after the long walk."
+  },
+  {
+    "id": 184,
+    "term": "I'm looking for",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A phrase used to say what you are trying to find.",
+    "example": "I'm looking for the nearest pharmacy."
+  },
+  {
+    "id": 185,
+    "term": "how much is it",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A question asking about the price of something.",
+    "example": "How much is it for a day ticket?"
+  },
+  {
+    "id": 186,
+    "term": "where is it",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A question asking about the location of something.",
+    "example": "Where is it? I cannot see the station."
+  },
+  {
+    "id": 187,
+    "term": "what time is it",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A question asking for the current time.",
+    "example": "What time is it? My phone is off."
+  },
+  {
+    "id": 188,
+    "term": "what happened",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A question asking about an event.",
+    "example": "What happened after the meeting?"
+  },
+  {
+    "id": 189,
+    "term": "what's next",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A question asking what will happen or be done afterward.",
+    "example": "We've finished this page; what's next?"
+  },
+  {
+    "id": 190,
+    "term": "that's great",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A phrase used to express approval or pleasure.",
+    "example": "That's great news about your new job!"
+  },
+  {
+    "id": 191,
+    "term": "well done",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Words used to praise someone's achievement.",
+    "example": "Well done on finishing the course."
+  },
+  {
+    "id": 192,
+    "term": "good luck",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Words used to wish someone success.",
+    "example": "Good luck with your presentation tomorrow."
+  },
+  {
+    "id": 193,
+    "term": "take care",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A friendly expression used when saying goodbye.",
+    "example": "Take care and have a safe journey."
+  },
+  {
+    "id": 194,
+    "term": "have a good day",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A friendly wish for someone's day.",
+    "example": "Have a good day, and see you tomorrow."
+  },
+  {
+    "id": 195,
+    "term": "I think so",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A phrase meaning that you believe something is true.",
+    "example": "I think so, but I will check the date."
+  },
+  {
+    "id": 196,
+    "term": "I hope so",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A phrase expressing a wish that something is true.",
+    "example": "I hope so; the forecast looks promising."
+  },
+  {
+    "id": 197,
+    "term": "not yet",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "A phrase saying something has not happened so far.",
+    "example": "Not yet; the package is still on its way."
+  },
+  {
+    "id": 198,
+    "term": "right away",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "Immediately or without delay.",
+    "example": "I will send you the details right away."
+  },
+  {
+    "id": 199,
+    "term": "in a minute",
+    "kind": "phrase",
+    "level": "A2",
+    "topic": "everyday",
+    "definition": "After a short period of time.",
+    "example": "I'll join you in a minute."
+  },
+  {
+    "id": 200,
+    "term": "on my way",
+    "kind": "phrase",
+    "level": "B1",
+    "topic": "everyday",
+    "definition": "A phrase saying that you are traveling toward a place.",
+    "example": "I'm on my way and should arrive soon."
+  }
+]
