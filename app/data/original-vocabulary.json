@@ -10,12 +10,12 @@
   },
   {
     "id": 29,
-    "term": "app",
+    "term": "latency",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "it",
-    "definition": "A program designed to help a user do a task.",
-    "example": "The app tracks my daily reading."
+    "definition": "The delay between a request being sent and the first response arriving.",
+    "example": "Moving servers closer to users cut API latency in half."
   },
   {
     "id": 30,
@@ -28,12 +28,12 @@
   },
   {
     "id": 31,
-    "term": "button",
+    "term": "bottleneck",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "it",
-    "definition": "A control that performs an action when selected.",
-    "example": "Press the button to save your work."
+    "definition": "A single stage in a system that limits the speed or capacity of the whole process.",
+    "example": "Database indexing turned out to be the main bottleneck under heavy load."
   },
   {
     "id": 32,
@@ -46,30 +46,30 @@
   },
   {
     "id": 33,
-    "term": "file",
+    "term": "throughput",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "it",
-    "definition": "A named collection of data stored on a device.",
-    "example": "I saved the file on my laptop."
+    "definition": "The amount of work or data a system can process in a given period of time.",
+    "example": "Batching writes significantly increased our pipeline throughput."
   },
   {
     "id": 34,
-    "term": "folder",
+    "term": "deprecation",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "it",
-    "definition": "A place used to organize files.",
-    "example": "Put the photos in a separate folder."
+    "definition": "The official marking of a feature or API as outdated and scheduled for removal.",
+    "example": "The deprecation notice gave teams six months to migrate endpoints."
   },
   {
     "id": 35,
-    "term": "link",
+    "term": "inference",
     "kind": "word",
-    "level": "A2",
-    "topic": "it",
-    "definition": "A reference that opens another page or resource.",
-    "example": "Click the link to read the guide."
+    "level": "B2",
+    "topic": "ai",
+    "definition": "The stage where a trained AI model generates predictions or outputs on new input.",
+    "example": "Quantizing the weights reduced inference costs without hurting accuracy."
   },
   {
     "id": 36,
@@ -190,12 +190,12 @@
   },
   {
     "id": 49,
-    "term": "keyboard",
+    "term": "overfitting",
     "kind": "word",
-    "level": "A2",
-    "topic": "it",
-    "definition": "A set of keys used to enter text or commands.",
-    "example": "My keyboard has a quiet space bar."
+    "level": "C1",
+    "topic": "ai",
+    "definition": "A modeling error where a model memorizes training examples and performs poorly on unseen data.",
+    "example": "Adding dropout and more varied examples prevented overfitting."
   },
   {
     "id": 50,
@@ -298,12 +298,12 @@
   },
   {
     "id": 61,
-    "term": "website",
+    "term": "benchmark",
     "kind": "word",
-    "level": "A2",
-    "topic": "it",
-    "definition": "A collection of related pages available online.",
-    "example": "The website explains how to join the class."
+    "level": "B2",
+    "topic": "ai",
+    "definition": "A standardized test or reference point used to compare system performance.",
+    "example": "The new release outperformed earlier models on every coding benchmark."
   },
   {
     "id": 62,
@@ -370,12 +370,12 @@
   },
   {
     "id": 69,
-    "term": "screen",
+    "term": "alignment",
     "kind": "word",
-    "level": "A2",
-    "topic": "it",
-    "definition": "A surface that displays visual information.",
-    "example": "The card fills most of the screen."
+    "level": "C1",
+    "topic": "ai",
+    "definition": "The process of steering an AI system so its behavior matches human intentions and safety rules.",
+    "example": "Alignment research focuses on keeping capable models predictable and helpful."
   },
   {
     "id": 70,
@@ -397,12 +397,12 @@
   },
   {
     "id": 72,
-    "term": "area",
+    "term": "precaution",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A particular part of a place.",
-    "example": "There is a quiet area near the window."
+    "definition": "An action taken in advance to prevent harm, failure, or inconvenience.",
+    "example": "As a precaution, we exported a full backup before the migration."
   },
   {
     "id": 73,
@@ -424,12 +424,12 @@
   },
   {
     "id": 75,
-    "term": "choice",
+    "term": "dilemma",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "An act of selecting between possibilities.",
-    "example": "You have a choice of two seats."
+    "definition": "A difficult situation requiring a choice between two equally undesirable or complex options.",
+    "example": "Launching early or polishing the product was a classic startup dilemma."
   },
   {
     "id": 76,
@@ -478,12 +478,12 @@
   },
   {
     "id": 81,
-    "term": "event",
+    "term": "milestone",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Something organized that happens at a particular time.",
-    "example": "The event starts at six tonight."
+    "definition": "A significant stage or turning point in the progress of a project or life.",
+    "example": "Reaching ten thousand active learners was a major milestone for the team."
   },
   {
     "id": 82,
@@ -514,12 +514,12 @@
   },
   {
     "id": 85,
-    "term": "habit",
+    "term": "incentive",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Something a person does regularly.",
-    "example": "Reading before bed became a habit."
+    "definition": "Something that motivates or encourages a person to take a particular action.",
+    "example": "Transparent bonuses gave the sales team a clear incentive to retain clients."
   },
   {
     "id": 86,
@@ -532,12 +532,12 @@
   },
   {
     "id": 87,
-    "term": "meeting",
+    "term": "consensus",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "An occasion when people gather to discuss something.",
-    "example": "Our meeting begins after lunch."
+    "definition": "General agreement reached among the members of a group.",
+    "example": "After two hours of debate, the committee reached a consensus on the budget."
   },
   {
     "id": 88,
@@ -550,12 +550,12 @@
   },
   {
     "id": 89,
-    "term": "neighbor",
+    "term": "rapport",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A person who lives near another person.",
-    "example": "Our neighbor brought us some tomatoes."
+    "definition": "A warm, trusting relationship in which people understand each other easily.",
+    "example": "She quickly built rapport with the new clients during the kickoff call."
   },
   {
     "id": 90,
@@ -586,12 +586,12 @@
   },
   {
     "id": 93,
-    "term": "plan",
+    "term": "contingency",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A set of things someone intends to do.",
-    "example": "Our plan is to leave early tomorrow."
+    "definition": "A possible future event or backup plan prepared for unexpected circumstances.",
+    "example": "Always keep a contingency fund in case a major supplier falls through."
   },
   {
     "id": 94,
@@ -604,12 +604,12 @@
   },
   {
     "id": 95,
-    "term": "question",
+    "term": "ambiguity",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "Words used to ask for information.",
-    "example": "I have a question about the schedule."
+    "definition": "The quality of being open to more than one interpretation; lack of clarity.",
+    "example": "Clear acceptance criteria eliminate ambiguity before engineering starts."
   },
   {
     "id": 96,
@@ -622,12 +622,12 @@
   },
   {
     "id": 97,
-    "term": "reply",
+    "term": "rebuttal",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "An answer to a message or question.",
-    "example": "I sent a reply this morning."
+    "definition": "A reasoned response arguing that a claim or criticism is false or flawed.",
+    "example": "He offered a calm, evidence-backed rebuttal to every objection raised."
   },
   {
     "id": 98,
@@ -694,12 +694,12 @@
   },
   {
     "id": 105,
-    "term": "ticket",
+    "term": "leverage",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A document that gives someone the right to travel or enter.",
-    "example": "I bought a ticket for the evening train."
+    "definition": "The power or strategic advantage used to achieve a better outcome.",
+    "example": "Having two competing job offers gave her strong leverage during negotiations."
   },
   {
     "id": 106,
@@ -721,21 +721,21 @@
   },
   {
     "id": 108,
-    "term": "weather",
+    "term": "outlook",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "The conditions outside, such as rain or sunshine.",
-    "example": "The weather is warmer today."
+    "definition": "A person's point of view, or the likely future state of a situation.",
+    "example": "Despite a slow quarter, the long-term economic outlook remains steady."
   },
   {
     "id": 109,
-    "term": "weekend",
+    "term": "burnout",
     "kind": "word",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Saturday and Sunday, often treated as a rest period.",
-    "example": "We are visiting friends this weekend."
+    "definition": "Physical or mental exhaustion caused by prolonged stress or overwork.",
+    "example": "Setting firm boundaries after work hours helped him recover from burnout."
   },
   {
     "id": 110,
@@ -748,21 +748,21 @@
   },
   {
     "id": 111,
-    "term": "wish",
+    "term": "aspiration",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A hope or desire for something.",
-    "example": "Her wish was to see the sea again."
+    "definition": "A strong ambition or desire to achieve something meaningful.",
+    "example": "Her long-term aspiration is to lead an independent research lab."
   },
   {
     "id": 112,
-    "term": "worry",
+    "term": "apprehension",
     "kind": "word",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A thought about something that may cause trouble.",
-    "example": "Money was his main worry at the time."
+    "definition": "Anxiety or unease that something unpleasant or difficult may happen.",
+    "example": "He walked into the boardroom with a quiet sense of apprehension."
   },
   {
     "id": 113,
@@ -811,21 +811,21 @@
   },
   {
     "id": 118,
-    "term": "turn on",
+    "term": "spin up",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "it",
-    "definition": "Start a device by using its power control.",
-    "example": "Turn on the monitor to see the screen."
+    "definition": "To quickly create and launch a server, container, or environment.",
+    "example": "We can spin up a staging instance in two minutes to reproduce the bug."
   },
   {
     "id": 119,
-    "term": "turn off",
+    "term": "roll back",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "it",
-    "definition": "Stop a device by using its power control.",
-    "example": "Please turn off the microphone after the call."
+    "definition": "To revert software or a database to a previous stable state after a failure.",
+    "example": "Error rates spiked after deployment, so the team decided to roll back immediately."
   },
   {
     "id": 120,
@@ -874,21 +874,21 @@
   },
   {
     "id": 125,
-    "term": "click on",
+    "term": "fine-tune a model",
     "kind": "phrase",
-    "level": "A2",
-    "topic": "it",
-    "definition": "Select something with a mouse or similar control.",
-    "example": "Click on the image to open it."
+    "level": "B2",
+    "topic": "ai",
+    "definition": "To adapt a pretrained AI model to a specific domain using targeted examples.",
+    "example": "They fine-tuned a compact model on medical transcripts to improve recall."
   },
   {
     "id": 126,
-    "term": "type in",
+    "term": "guardrail a prompt",
     "kind": "phrase",
-    "level": "A2",
-    "topic": "it",
-    "definition": "Enter text using a keyboard.",
-    "example": "Type in your name before continuing."
+    "level": "C1",
+    "topic": "ai",
+    "definition": "To add explicit rules and constraints that keep an AI assistant within safe boundaries.",
+    "example": "Engineers guardrailed the support prompt so it never invents refund policies."
   },
   {
     "id": 127,
@@ -919,21 +919,21 @@
   },
   {
     "id": 130,
-    "term": "save a file",
+    "term": "scale horizontally",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "it",
-    "definition": "Store a named set of data for later use.",
-    "example": "Save a file before closing the editor."
+    "definition": "To increase capacity by adding more machines rather than upgrading a single server.",
+    "example": "Stateless services are much easier to scale horizontally during traffic spikes."
   },
   {
     "id": 131,
-    "term": "open a file",
+    "term": "provision resources",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "it",
-    "definition": "Make a stored file available to view or edit.",
-    "example": "Open a file from the project folder."
+    "definition": "To allocate and configure computing infrastructure so it is ready for use.",
+    "example": "Terraform scripts automatically provision cloud resources for each new region."
   },
   {
     "id": 132,
@@ -1009,12 +1009,12 @@
   },
   {
     "id": 140,
-    "term": "close a window",
+    "term": "mitigate a vulnerability",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "it",
-    "definition": "Remove an open window from the screen.",
-    "example": "Close a window after saving your work."
+    "definition": "To reduce the severity or exploitability of a security flaw.",
+    "example": "Strict rate limiting helped mitigate the vulnerability until a patch shipped."
   },
   {
     "id": 141,
@@ -1162,165 +1162,165 @@
   },
   {
     "id": 157,
-    "term": "how are you",
+    "term": "catch up with",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A greeting that asks about someone's well-being.",
-    "example": "Hi, how are you today?"
+    "definition": "To reconnect with someone and exchange recent news, or reach the same standard.",
+    "example": "Let's grab coffee on Friday and catch up with each other's projects."
   },
   {
     "id": 158,
-    "term": "I'm fine",
+    "term": "keep an open mind",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A simple way to say that you are well.",
-    "example": "I'm fine, thanks for asking."
+    "definition": "To stay willing to consider new ideas or perspectives without premature judgment.",
+    "example": "Keep an open mind during the review—the design might surprise you."
   },
   {
     "id": 159,
-    "term": "see you later",
+    "term": "touch base",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A casual goodbye when you expect to meet again.",
-    "example": "See you later, and enjoy your lunch!"
+    "definition": "To briefly contact someone to check progress or align on next steps.",
+    "example": "I'll touch base with the design team tomorrow morning before we finalize."
   },
   {
     "id": 160,
-    "term": "nice to meet you",
+    "term": "break the ice",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A polite greeting when meeting someone for the first time.",
-    "example": "Nice to meet you, Maya."
+    "definition": "To ease tension and start friendly conversation in an unfamiliar group.",
+    "example": "A quick lightning round of introductions helped break the ice at the workshop."
   },
   {
     "id": 161,
-    "term": "excuse me",
+    "term": "bear with me",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A polite phrase used to get attention or apologize.",
-    "example": "Excuse me, is this seat taken?"
+    "definition": "A polite request asking someone to stay patient while you resolve something.",
+    "example": "Bear with me for a second while I pull up the quarterly figures."
   },
   {
     "id": 162,
-    "term": "thank you",
+    "term": "give credit where it's due",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Words used to express appreciation.",
-    "example": "Thank you for helping with the bags."
+    "definition": "To openly acknowledge someone's good work or valid point.",
+    "example": "Give credit where it's due: her refactoring cut build times in half."
   },
   {
     "id": 163,
-    "term": "you're welcome",
+    "term": "go out of your way",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A polite reply to someone's thanks.",
-    "example": "You're welcome; I'm glad I could help."
+    "definition": "To make a special extra effort to help someone or accomplish something.",
+    "example": "Our host went out of his way to recommend quiet local restaurants."
   },
   {
     "id": 164,
-    "term": "I'm sorry",
+    "term": "make amends",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "Words used to apologize or express sympathy.",
-    "example": "I'm sorry I missed your call."
+    "definition": "To do something positive to repair trust after a mistake or offense.",
+    "example": "He apologized honestly and offered to cover the extra shift to make amends."
   },
   {
     "id": 165,
-    "term": "come in",
+    "term": "step up to the plate",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "An invitation to enter a place.",
-    "example": "Come in and have a seat."
+    "definition": "To take responsibility and act decisively when a difficult moment arrives.",
+    "example": "When the lead fell ill, Maya stepped up to the plate and ran the demo."
   },
   {
     "id": 166,
-    "term": "sit down",
+    "term": "settle in",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "Take a seat.",
-    "example": "Please sit down while you wait."
+    "definition": "To become comfortable and familiar with a new place, role, or routine.",
+    "example": "It took about three weeks to settle in after relocating to Lisbon."
   },
   {
     "id": 167,
-    "term": "stand up",
+    "term": "stand your ground",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Move from sitting to a standing position.",
-    "example": "Everyone had to stand up for the photo."
+    "definition": "To hold firm to your principles or position despite pressure to back down.",
+    "example": "She stood her ground on data privacy even when stakeholders pushed back."
   },
   {
     "id": 168,
-    "term": "hurry up",
+    "term": "pick up the pace",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Do something more quickly.",
-    "example": "Hurry up or we will miss the bus."
+    "definition": "To start moving or working faster in order to meet a goal or deadline.",
+    "example": "We need to pick up the pace if we want the beta ready before Friday."
   },
   {
     "id": 169,
-    "term": "slow down",
+    "term": "take a step back",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Move or do something less quickly.",
-    "example": "Please slow down; I am taking notes."
+    "definition": "To pause and look at a situation from a wider, calmer perspective.",
+    "example": "Let's take a step back and ask whether we are solving the right problem."
   },
   {
     "id": 170,
-    "term": "wait a moment",
+    "term": "hold off on",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Pause for a short time.",
-    "example": "Wait a moment while I check the address."
+    "definition": "To intentionally delay making a decision or taking action for now.",
+    "example": "Let's hold off on announcing the price change until the audit finishes."
   },
   {
     "id": 171,
-    "term": "I'm not sure",
+    "term": "on the fence",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A way to say that you do not know or have not decided.",
-    "example": "I'm not sure which train to take."
+    "definition": "Undecided between two competing options or viewpoints.",
+    "example": "I'm still on the fence about switching from a laptop to a desktop setup."
   },
   {
     "id": 172,
-    "term": "I don't know",
+    "term": "draw a blank",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A direct way to say that you lack the information.",
-    "example": "I don't know where the keys are."
+    "definition": "To fail to remember something or find no answer despite trying.",
+    "example": "I recognized his face immediately, yet drew a complete blank on his name."
   },
   {
     "id": 173,
-    "term": "of course",
+    "term": "without a doubt",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A phrase used to agree readily or say something is expected.",
-    "example": "Of course you can borrow my pen."
+    "definition": "Certainly; with complete confidence and no hesitation.",
+    "example": "That was without a doubt the clearest technical talk of the conference."
   },
   {
     "id": 174,
-    "term": "that's okay",
+    "term": "no harm done",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A way to say a situation or mistake is acceptable.",
-    "example": "That's okay; we can try again tomorrow."
+    "definition": "Used to reassure someone that a small mistake caused no lasting damage.",
+    "example": "We caught the typo before printing—no harm done."
   },
   {
     "id": 175,
@@ -1333,12 +1333,12 @@
   },
   {
     "id": 176,
-    "term": "I agree",
+    "term": "see eye to eye",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A way to say that you share someone's view.",
-    "example": "I agree that the room needs more light."
+    "definition": "To agree fully with someone about a particular issue.",
+    "example": "We don't always see eye to eye on style, but we share the same goal."
   },
   {
     "id": 177,
@@ -1360,147 +1360,147 @@
   },
   {
     "id": 179,
-    "term": "can you help me",
+    "term": "lend a hand",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A polite request for assistance.",
-    "example": "Can you help me carry this box?"
+    "definition": "To help someone with a practical task.",
+    "example": "Could you lend a hand moving these monitors to the second floor?"
   },
   {
     "id": 180,
-    "term": "I need help",
+    "term": "in a bind",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A statement that assistance is needed.",
-    "example": "I need help finding the right platform."
+    "definition": "Caught in a tight, awkward, or difficult situation with limited options.",
+    "example": "The last-minute flight cancellation put the whole crew in a bind."
   },
   {
     "id": 181,
-    "term": "I'm ready",
+    "term": "hit the ground running",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A statement that you are prepared to begin.",
-    "example": "I'm ready whenever you are."
+    "definition": "To start a new role or project with immediate energy and effectiveness.",
+    "example": "Her prior experience meant she could hit the ground running on day one."
   },
   {
     "id": 182,
-    "term": "I'm hungry",
+    "term": "work up an appetite",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A statement that you want food.",
-    "example": "I'm hungry; shall we make lunch?"
+    "definition": "To become genuinely hungry through physical activity or effort.",
+    "example": "Four hours of hiking along the ridge really worked up an appetite."
   },
   {
     "id": 183,
-    "term": "I'm tired",
+    "term": "run on fumes",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A statement that you need rest.",
-    "example": "I'm tired after the long walk."
+    "definition": "To keep going despite being almost completely exhausted or out of energy.",
+    "example": "By Thursday evening, the launch team was clearly running on fumes."
   },
   {
     "id": 184,
-    "term": "I'm looking for",
+    "term": "keep an eye out for",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A phrase used to say what you are trying to find.",
-    "example": "I'm looking for the nearest pharmacy."
+    "definition": "To stay alert so you notice someone or something when it appears.",
+    "example": "Keep an eye out for any unusual latency spikes after the rollout."
   },
   {
     "id": 185,
-    "term": "how much is it",
+    "term": "break the bank",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A question asking about the price of something.",
-    "example": "How much is it for a day ticket?"
+    "definition": "To cost far more money than someone can reasonably afford.",
+    "example": "You can build a reliable home studio without breaking the bank."
   },
   {
     "id": 186,
-    "term": "where is it",
+    "term": "get your bearings",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A question asking about the location of something.",
-    "example": "Where is it? I cannot see the station."
+    "definition": "To orient yourself and understand where you are or how a situation works.",
+    "example": "Take a few minutes to get your bearings before diving into the codebase."
   },
   {
     "id": 187,
-    "term": "what time is it",
+    "term": "against the clock",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A question asking for the current time.",
-    "example": "What time is it? My phone is off."
+    "definition": "Working rapidly under strict time pressure to finish before a deadline.",
+    "example": "The repair crew worked against the clock to restore power before dusk."
   },
   {
     "id": 188,
-    "term": "what happened",
+    "term": "get to the bottom of",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A question asking about an event.",
-    "example": "What happened after the meeting?"
+    "definition": "To investigate thoroughly until you uncover the true cause of a problem.",
+    "example": "We stayed late to get to the bottom of the intermittent checkout failure."
   },
   {
     "id": 189,
-    "term": "what's next",
+    "term": "pave the way for",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "A question asking what will happen or be done afterward.",
-    "example": "We've finished this page; what's next?"
+    "definition": "To create the conditions that make a later development possible.",
+    "example": "Early open-source standards paved the way for modern cloud infrastructure."
   },
   {
     "id": 190,
-    "term": "that's great",
+    "term": "exceed expectations",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A phrase used to express approval or pleasure.",
-    "example": "That's great news about your new job!"
+    "definition": "To turn out noticeably better than people originally hoped or predicted.",
+    "example": "Battery life on the prototype exceeded expectations by nearly three hours."
   },
   {
     "id": 191,
-    "term": "well done",
+    "term": "pull it off",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "Words used to praise someone's achievement.",
-    "example": "Well done on finishing the course."
+    "definition": "To succeed in accomplishing something difficult or ambitious.",
+    "example": "Nobody thought they could ship in six weeks, yet they managed to pull it off."
   },
   {
     "id": 192,
-    "term": "good luck",
+    "term": "keep your fingers crossed",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "Words used to wish someone success.",
-    "example": "Good luck with your presentation tomorrow."
+    "definition": "To hope strongly that something uncertain will turn out well.",
+    "example": "Keep your fingers crossed that the visa approval arrives before Monday."
   },
   {
     "id": 193,
-    "term": "take care",
+    "term": "look out for yourself",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A friendly expression used when saying goodbye.",
-    "example": "Take care and have a safe journey."
+    "definition": "To protect your own health, interests, and well-being.",
+    "example": "Deadlines matter, but remember to look out for yourself and get real rest."
   },
   {
     "id": 194,
-    "term": "have a good day",
+    "term": "make the most of",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B1",
     "topic": "everyday",
-    "definition": "A friendly wish for someone's day.",
-    "example": "Have a good day, and see you tomorrow."
+    "definition": "To use an opportunity, time, or resource as fully and well as possible.",
+    "example": "Let's make the most of the sunny afternoon and work from the courtyard."
   },
   {
     "id": 195,
@@ -1522,30 +1522,30 @@
   },
   {
     "id": 197,
-    "term": "not yet",
+    "term": "up in the air",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "A phrase saying something has not happened so far.",
-    "example": "Not yet; the package is still on its way."
+    "definition": "Still uncertain or unsettled, with no final decision made yet.",
+    "example": "Our autumn travel dates are still up in the air until the schedule locks."
   },
   {
     "id": 198,
-    "term": "right away",
+    "term": "at the drop of a hat",
     "kind": "phrase",
-    "level": "A2",
+    "level": "C1",
     "topic": "everyday",
-    "definition": "Immediately or without delay.",
-    "example": "I will send you the details right away."
+    "definition": "Immediately, without needing persuasion or advance notice.",
+    "example": "Whenever a friend needs airport pickup, he is ready to help at the drop of a hat."
   },
   {
     "id": 199,
-    "term": "in a minute",
+    "term": "in the nick of time",
     "kind": "phrase",
-    "level": "A2",
+    "level": "B2",
     "topic": "everyday",
-    "definition": "After a short period of time.",
-    "example": "I'll join you in a minute."
+    "definition": "Just before it is too late to prevent a problem or miss an opportunity.",
+    "example": "The automated alert fired in the nick of time, preventing data loss."
   },
   {
     "id": 200,

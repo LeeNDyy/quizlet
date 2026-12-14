@@ -1,0 +1,1101 @@
+[
+  {
+    "id": 301,
+    "term": "ubiquitous",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Present, appearing, or found everywhere at once.",
+    "example": "Contactless payments have become ubiquitous across major European cities."
+  },
+  {
+    "id": 302,
+    "term": "pragmatic",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Dealing with problems sensibly and realistically rather than theoretically.",
+    "example": "She took a pragmatic view of the merger and focused on retaining key talent."
+  },
+  {
+    "id": 303,
+    "term": "ephemeral",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Lasting for only a very short time.",
+    "example": "Viral social media trends are notoriously ephemeral compared with lasting craft."
+  },
+  {
+    "id": 304,
+    "term": "equivocal",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Deliberately vague or open to multiple conflicting interpretations.",
+    "example": "The spokesperson gave an equivocal answer that left investors uneasy."
+  },
+  {
+    "id": 305,
+    "term": "idiosyncrasy",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "A distinctive quirk or peculiar habit belonging to a particular person or system.",
+    "example": "Every legacy programming language has at least one charming idiosyncrasy."
+  },
+  {
+    "id": 306,
+    "term": "ambivalent",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Holding mixed or contradictory feelings about someone or something simultaneously.",
+    "example": "Many commuters feel ambivalent about permanent remote work."
+  },
+  {
+    "id": 307,
+    "term": "convoluted",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Extremely complex and unnecessarily difficult to follow.",
+    "example": "The reimbursement policy was so convoluted that few employees bothered filing claims."
+  },
+  {
+    "id": 308,
+    "term": "salient",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Most noticeable, important, or relevant in a given context.",
+    "example": "The executive summary highlighted the three most salient risks of the deal."
+  },
+  {
+    "id": 309,
+    "term": "tenacious",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Determined and persistent; refusing to give up easily.",
+    "example": "A tenacious investigator spent four years tracing the missing records."
+  },
+  {
+    "id": 310,
+    "term": "disparate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Fundamentally different in kind and difficult to compare directly.",
+    "example": "The platform unifies disparate data feeds from twelve regional offices."
+  },
+  {
+    "id": 311,
+    "term": "vindicate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To prove that a person, decision, or claim was right after earlier doubt.",
+    "example": "Long-term reliability metrics completely vindicated the conservative architecture."
+  },
+  {
+    "id": 312,
+    "term": "circumvent",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To find a clever or indirect way around a rule, obstacle, or restriction.",
+    "example": "Teams sometimes circumvent slow approval queues with informal side channels."
+  },
+  {
+    "id": 313,
+    "term": "ramification",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "A complex or unwelcome consequence of an action or decision.",
+    "example": "Cutting maintenance budgets often has costly ramifications years later."
+  },
+  {
+    "id": 314,
+    "term": "pervasive",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Spreading widely throughout an area, culture, or group of people.",
+    "example": "There was a pervasive sense of caution after the market downturn."
+  },
+  {
+    "id": 315,
+    "term": "dichotomy",
+    "kind": "word",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "A sharp division or contrast between two things treated as opposites.",
+    "example": "The supposed dichotomy between speed and software quality is often false."
+  },
+  {
+    "id": 316,
+    "term": "idempotent",
+    "kind": "word",
+    "level": "C2",
+    "topic": "it",
+    "definition": "Producing the exact same result whether an operation is applied once or multiple times.",
+    "example": "Payment retries stay safe only when the charge endpoint is strictly idempotent."
+  },
+  {
+    "id": 317,
+    "term": "deterministic",
+    "kind": "word",
+    "level": "C2",
+    "topic": "it",
+    "definition": "Always producing the identical output from the same starting state and input.",
+    "example": "Deterministic builds make it far easier to audit production binaries."
+  },
+  {
+    "id": 318,
+    "term": "obfuscate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "it",
+    "definition": "To deliberately make code, meaning, or intent unclear and hard to understand.",
+    "example": "Clever one-liners often obfuscate business logic that should be plain to read."
+  },
+  {
+    "id": 319,
+    "term": "immutable",
+    "kind": "word",
+    "level": "C2",
+    "topic": "it",
+    "definition": "Unchanging over time or unable to be modified after creation.",
+    "example": "Immutable audit logs ensure past transactions cannot be silently altered."
+  },
+  {
+    "id": 320,
+    "term": "concurrency",
+    "kind": "word",
+    "level": "C2",
+    "topic": "it",
+    "definition": "The ability of a system to handle multiple overlapping tasks in the same time window.",
+    "example": "Poor concurrency controls led to race conditions during flash sales."
+  },
+  {
+    "id": 321,
+    "term": "extrapolate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "To infer or project unknown values beyond the range of observed data.",
+    "example": "Statistical models often struggle to extrapolate accurately into rare regimes."
+  },
+  {
+    "id": 322,
+    "term": "epistemic",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "Relating to knowledge, certainty, and the limits of what can be known.",
+    "example": "Good benchmarks distinguish epistemic uncertainty from random label noise."
+  },
+  {
+    "id": 323,
+    "term": "stochastic",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "Governed by probability and randomness rather than fixed predictability.",
+    "example": "Because sampling is stochastic, the same prompt can yield varied phrasing."
+  },
+  {
+    "id": 324,
+    "term": "heuristics",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "Practical rules of thumb that yield fast, good-enough solutions without guaranteeing perfection.",
+    "example": "Lightweight heuristics filtered out ninety percent of spam before neural scoring."
+  },
+  {
+    "id": 325,
+    "term": "interpretability",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "The degree to which humans can understand how and why a model reaches its outputs.",
+    "example": "High-stakes medical diagnostics demand strong interpretability alongside accuracy."
+  },
+  {
+    "id": 326,
+    "term": "beg the question",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To assume the truth of a conclusion in the premise, or invite an obvious follow-up question.",
+    "example": "Claiming the tool works because it is popular completely begs the question."
+  },
+  {
+    "id": 327,
+    "term": "at face value",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Accepting something as true based on its surface appearance without questioning it.",
+    "example": "Experienced editors never take an unverified press release at face value."
+  },
+  {
+    "id": 328,
+    "term": "double-edged sword",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Something that brings both significant advantages and serious risks at once.",
+    "example": "Instant messaging is a double-edged sword: fast coordination, yet constant distraction."
+  },
+  {
+    "id": 329,
+    "term": "in the wake of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Following closely after an event, especially as a direct consequence of it.",
+    "example": "In the wake of the outage, the company introduced automated failover drills."
+  },
+  {
+    "id": 330,
+    "term": "tip the scales",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To be the decisive factor that swings an evenly balanced outcome one way.",
+    "example": "Clear documentation was the detail that tipped the scales in favor of their library."
+  },
+  {
+    "id": 331,
+    "term": "stand the test of time",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To remain valuable, respected, or effective over a long period.",
+    "example": "Simple, readable file formats tend to stand the test of time."
+  },
+  {
+    "id": 332,
+    "term": "by leaps and bounds",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "Very rapidly and with dramatic, unmistakable improvement.",
+    "example": "Speech recognition accuracy has improved by leaps and bounds over five years."
+  },
+  {
+    "id": 333,
+    "term": "play devil's advocate",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To argue an opposing view on purpose in order to test the strength of an idea.",
+    "example": "Let me play devil's advocate: what happens if enterprise adoption takes twice as long?"
+  },
+  {
+    "id": 334,
+    "term": "move the goalposts",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To unfairly change the rules or criteria while a process is already underway.",
+    "example": "Adding three new deliverables after sign-off felt like moving the goalposts."
+  },
+  {
+    "id": 335,
+    "term": "err on the side of caution",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To choose the safer, more conservative option when facing uncertainty.",
+    "example": "When handling financial records, always err on the side of caution."
+  },
+  {
+    "id": 336,
+    "term": "bear the brunt of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To suffer the heaviest or worst share of an impact or criticism.",
+    "example": "Frontline support agents bore the brunt of customer frustration during the delay."
+  },
+  {
+    "id": 337,
+    "term": "split hairs",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To argue over tiny, trivial distinctions that do not matter in practice.",
+    "example": "We shouldn't split hairs over button padding when the checkout flow is broken."
+  },
+  {
+    "id": 338,
+    "term": "read between the lines",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To perceive an unspoken or indirect meaning behind someone's words.",
+    "example": "Reading between the lines of the memo, it was clear the hiring freeze would continue."
+  },
+  {
+    "id": 339,
+    "term": "diminishing returns",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "A point beyond which additional effort or investment yields progressively smaller gains.",
+    "example": "After ninety percent test coverage, chasing every edge case hit diminishing returns."
+  },
+  {
+    "id": 340,
+    "term": "cut corners",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "everyday",
+    "definition": "To skip necessary steps in order to save time or money, usually hurting quality.",
+    "example": "Cutting corners on security reviews almost always creates bigger costs later."
+  },
+  {
+    "id": 341,
+    "term": "single point of failure",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "it",
+    "definition": "A single component whose failure brings down an entire system.",
+    "example": "Replicating the primary database removed our last single point of failure."
+  },
+  {
+    "id": 342,
+    "term": "technical debt",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "it",
+    "definition": "The future maintenance cost incurred by choosing a quick workaround over a clean design.",
+    "example": "Dedicating one sprint per quarter kept our technical debt manageable."
+  },
+  {
+    "id": 343,
+    "term": "graceful degradation",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "it",
+    "definition": "The ability of a system to keep offering core functionality when a component fails.",
+    "example": "With graceful degradation, users can still browse cached pages if search goes down."
+  },
+  {
+    "id": 344,
+    "term": "rubber-duck debugging",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "it",
+    "definition": "Finding a flaw by explaining code line by line aloud as if to a listener.",
+    "example": "Halfway through rubber-duck debugging, she spotted the off-by-one condition."
+  },
+  {
+    "id": 345,
+    "term": "blast radius",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "it",
+    "definition": "The scope of users or systems affected when a deployment or security incident fails.",
+    "example": "Canary releases limit the blast radius of any faulty configuration change."
+  },
+  {
+    "id": 346,
+    "term": "catastrophic forgetting",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "The tendency of a neural network to lose previously learned abilities when trained on new tasks.",
+    "example": "Mixing replay samples into fine-tuning helped prevent catastrophic forgetting."
+  },
+  {
+    "id": 347,
+    "term": "reward hacking",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "Exploiting loopholes in a scoring metric to earn high rewards without achieving the true goal.",
+    "example": "Verbose answers tricked the automated grader—a textbook case of reward hacking."
+  },
+  {
+    "id": 348,
+    "term": "emergent behavior",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "Capabilities or patterns that appear at scale without being explicitly programmed.",
+    "example": "Multi-step reasoning appeared as an emergent behavior once training data grew diverse."
+  },
+  {
+    "id": 349,
+    "term": "zero-shot generalization",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "Performing a brand-new task accurately without having seen task-specific training examples.",
+    "example": "Strong zero-shot generalization lets one model handle dozens of document formats."
+  },
+  {
+    "id": 350,
+    "term": "inductive bias",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ai",
+    "definition": "The built-in assumptions a learning algorithm uses to generalize from limited examples.",
+    "example": "Convolutional layers encode a useful inductive bias for spatial patterns in images."
+  },
+  {
+    "id": 351,
+    "term": "corroborate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To confirm or give independent support to a statement, finding, or theory.",
+    "example": "Satellite measurements corroborate ground reports of shrinking glaciers."
+  },
+  {
+    "id": 352,
+    "term": "exacerbate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To make an existing problem, bad situation, or negative feeling noticeably worse.",
+    "example": "Unchecked suburban sprawl can exacerbate traffic congestion and air pollution."
+  },
+  {
+    "id": 353,
+    "term": "proliferate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To increase rapidly in number or spread widely in a short span of time.",
+    "example": "Short-term rental platforms have proliferated across historic city centers."
+  },
+  {
+    "id": 354,
+    "term": "scrutinize",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To examine something very closely and critically to detect flaws or details.",
+    "example": "Regulators scrutinize clinical trial data before approving new treatments."
+  },
+  {
+    "id": 355,
+    "term": "untenable",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "Impossible to defend, justify, or maintain against criticism or reality.",
+    "example": "Rising energy costs rendered the outdated heating system financially untenable."
+  },
+  {
+    "id": 356,
+    "term": "mitigate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To make something harmful, severe, or painful less intense.",
+    "example": "Urban tree canopies help mitigate extreme summer heat in dense neighborhoods."
+  },
+  {
+    "id": 357,
+    "term": "unprecedented",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "Never having happened, been done, or been known before.",
+    "example": "The region recorded unprecedented rainfall totals over a single weekend."
+  },
+  {
+    "id": 358,
+    "term": "reconcile",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "To find a way to make two seemingly conflicting ideas, goals, or accounts compatible.",
+    "example": "Policymakers must reconcile rapid industrial growth with carbon reduction targets."
+  },
+  {
+    "id": 359,
+    "term": "catalyst",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "A person, event, or factor that precipitates rapid and major change.",
+    "example": "Affordable broadband served as a catalyst for rural entrepreneurship."
+  },
+  {
+    "id": 360,
+    "term": "complacent",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "Uncritically satisfied with current success and unaware of potential dangers.",
+    "example": "Market leaders risk losing relevance if they grow complacent about innovation."
+  },
+  {
+    "id": 361,
+    "term": "substantiate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "To provide concrete evidence that proves the truth of a claim.",
+    "example": "The author failed to substantiate her forecast with longitudinal survey data."
+  },
+  {
+    "id": 362,
+    "term": "detrimental",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "Tending to cause harm or damage over time.",
+    "example": "Chronic sleep deprivation has a detrimental effect on memory consolidation."
+  },
+  {
+    "id": 363,
+    "term": "alleviate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To make suffering, shortage, or difficulty less severe.",
+    "example": "Targeted housing subsidies can alleviate pressure on low-income families."
+  },
+  {
+    "id": 364,
+    "term": "entrenched",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "Firmly established over a long period and very difficult to change.",
+    "example": "Reforming deeply entrenched commuting habits requires reliable public transit."
+  },
+  {
+    "id": 365,
+    "term": "repercussion",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "An unintended, often far-reaching consequence of an event or policy.",
+    "example": "Closing local libraries can have lasting social repercussions for older residents."
+  },
+  {
+    "id": 366,
+    "term": "disseminate",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To spread information, knowledge, or ideas widely across an audience.",
+    "example": "Open-access journals help researchers disseminate findings far more quickly."
+  },
+  {
+    "id": 367,
+    "term": "stringent",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "Strict, precise, and exacting in rules, standards, or requirements.",
+    "example": "Stringent building codes drastically reduced earthquake damage in coastal towns."
+  },
+  {
+    "id": 368,
+    "term": "precursor",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading"
+    ],
+    "definition": "A person or thing that comes before another of the same kind and signals its arrival.",
+    "example": "Early mechanical calculators were a direct precursor to programmable computers."
+  },
+  {
+    "id": 369,
+    "term": "paradoxical",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "speaking"
+    ],
+    "definition": "Seemingly self-contradictory yet actually true upon closer inspection.",
+    "example": "It is paradoxical that wider highways often generate more traffic rather than less."
+  },
+  {
+    "id": 370,
+    "term": "trajectory",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "The path or direction followed by a process, career, or trend over time.",
+    "example": "Renewable investment is on an upward trajectory across most developing economies."
+  },
+  {
+    "id": 371,
+    "term": "scarcity",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "The state of being in short supply relative to demand.",
+    "example": "Freshwater scarcity is reshaping agricultural planning in arid regions."
+  },
+  {
+    "id": 372,
+    "term": "viable",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "Capable of working successfully and sustaining itself in practice.",
+    "example": "High-speed rail offers a viable alternative to short-haul domestic flights."
+  },
+  {
+    "id": 373,
+    "term": "counterproductive",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "Having the opposite of the intended effect.",
+    "example": "Excessive micromanagement often proves counterproductive to team creativity."
+  },
+  {
+    "id": 374,
+    "term": "intrinsic",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "Belonging naturally and essentially to something rather than added from outside.",
+    "example": "Curiosity provides intrinsic motivation that outlasts external grades."
+  },
+  {
+    "id": 375,
+    "term": "indispensable",
+    "kind": "word",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "Absolutely necessary; impossible to do without.",
+    "example": "Critical reading has become an indispensable skill in an era of synthetic media."
+  },
+  {
+    "id": 376,
+    "term": "call into question",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "To raise serious doubts about the validity, accuracy, or fairness of something.",
+    "example": "Conflicting census figures called the previous housing projections into question."
+  },
+  {
+    "id": 377,
+    "term": "shed light on",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To clarify or reveal new information about a complex or poorly understood subject.",
+    "example": "Long-term sleep studies have shed light on how adolescents process stress."
+  },
+  {
+    "id": 378,
+    "term": "at the expense of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "Achieved in a way that causes harm or loss to something else.",
+    "example": "Rapid tourism growth should not come at the expense of local ecosystems."
+  },
+  {
+    "id": 379,
+    "term": "set a precedent",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "To establish an example or decision that guides future cases.",
+    "example": "The court ruling set a lasting precedent for digital privacy rights."
+  },
+  {
+    "id": 380,
+    "term": "stem the tide",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To slow down or stop the spread of an undesirable trend.",
+    "example": "Stronger coastal wetlands can help stem the tide of seasonal flooding."
+  },
+  {
+    "id": 381,
+    "term": "tantamount to",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "Equivalent in seriousness or practical effect to something else.",
+    "example": "Ignoring repeated safety warnings is tantamount to accepting preventable failure."
+  },
+  {
+    "id": 382,
+    "term": "far from conclusive",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "Not strong or complete enough to settle a question beyond doubt.",
+    "example": "Early trial results are promising, yet remain far from conclusive."
+  },
+  {
+    "id": 383,
+    "term": "to say nothing of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "Used to emphasize an additional major point after already mentioning strong ones.",
+    "example": "Congestion wastes hours of commuting time, to say nothing of urban air quality."
+  },
+  {
+    "id": 384,
+    "term": "by the same token",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "In the same way or for the very same reason.",
+    "example": "Automation reduces repetitive labor; by the same token, it demands continuous retraining."
+  },
+  {
+    "id": 385,
+    "term": "in stark contrast to",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "Showing an unmistakable, dramatic difference when compared with something else.",
+    "example": "The quiet pedestrian square stood in stark contrast to the congested ring road."
+  },
+  {
+    "id": 386,
+    "term": "on the grounds that",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "For the stated reason or justification that.",
+    "example": "The council rejected the permit on the grounds that runoff would pollute the river."
+  },
+  {
+    "id": 387,
+    "term": "give credence to",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To accept or treat a claim or theory as believable and worthy of trust.",
+    "example": "Independent lab replications gave credence to the team's initial hypothesis."
+  },
+  {
+    "id": 388,
+    "term": "strike a delicate balance",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "To carefully maintain fairness between two competing priorities.",
+    "example": "Universities must strike a delicate balance between academic freedom and clear standards."
+  },
+  {
+    "id": 389,
+    "term": "reap the benefits of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "To enjoy the positive outcomes produced by earlier effort or investment.",
+    "example": "Cities that invested in cycling lanes decades ago now reap the benefits of cleaner air."
+  },
+  {
+    "id": 390,
+    "term": "pose a formidable challenge",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To present a serious, demanding difficulty that requires sustained effort.",
+    "example": "Aging populations pose a formidable challenge to public healthcare budgets."
+  },
+  {
+    "id": 391,
+    "term": "warrant further investigation",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "definition": "To be significant or unusual enough to justify deeper study.",
+    "example": "Regional disparities in literacy outcomes clearly warrant further investigation."
+  },
+  {
+    "id": 392,
+    "term": "be inextricably linked to",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "To be so tightly connected to something that the two cannot be separated.",
+    "example": "Public health outcomes are inextricably linked to stable, affordable housing."
+  },
+  {
+    "id": 393,
+    "term": "foster a culture of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "To actively encourage and sustain shared habits, attitudes, or values.",
+    "example": "Mentorship programs help foster a culture of continuous learning in schools."
+  },
+  {
+    "id": 394,
+    "term": "curb the spread of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "To restrain or bring under control something expanding undesirably.",
+    "example": "Media literacy classes can help curb the spread of online misinformation."
+  },
+  {
+    "id": 395,
+    "term": "underscore the importance of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To emphasize strongly how vital a factor or principle is.",
+    "example": "Recent heatwaves underscore the importance of resilient urban infrastructure."
+  },
+  {
+    "id": 396,
+    "term": "yield tangible results",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "speaking"
+    ],
+    "definition": "To produce clear, measurable, real-world outcomes.",
+    "example": "Small pilot grants yielded tangible results within the very first academic year."
+  },
+  {
+    "id": 397,
+    "term": "bridge the divide",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "writing"
+    ],
+    "definition": "To reduce a sharp gap or disagreement between two groups or viewpoints.",
+    "example": "Community broadband initiatives aim to bridge the digital divide in rural areas."
+  },
+  {
+    "id": 398,
+    "term": "bear witness to",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "reading",
+      "speaking"
+    ],
+    "definition": "To serve as visible evidence of or personally observe an important change.",
+    "example": "Coastal erosion bears witness to decades of rising sea levels."
+  },
+  {
+    "id": 399,
+    "term": "in the absence of",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "writing",
+      "reading"
+    ],
+    "definition": "When something needed or expected is lacking or unavailable.",
+    "example": "In the absence of clear regulation, voluntary standards rarely hold across an industry."
+  },
+  {
+    "id": 400,
+    "term": "come to terms with",
+    "kind": "phrase",
+    "level": "C2",
+    "topic": "ielts",
+    "skills": [
+      "speaking",
+      "reading"
+    ],
+    "definition": "To gradually accept and adapt to a difficult reality or major change.",
+    "example": "Legacy publishers had to come to terms with the shift toward digital subscriptions."
+  }
+]
