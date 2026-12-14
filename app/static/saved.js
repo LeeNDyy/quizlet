@@ -1,4 +1,5 @@
 const $ = id => document.getElementById(id);
+const LOUPE_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>';
 let items = [], saved = new Set(), kind = 'all', generation = 0;
 const pending = new Set();
 let imageOpener = null;
@@ -18,11 +19,31 @@ function setCredit(target, info) {
     target.append(sourceLink, document.createTextNode(' · '), licenseLink, document.createTextNode(' · resized')); target.hidden = false;
   } catch (_) { target.hidden = true; }
 }
-function closeImage() { if ($('savedImageDialog').open) $('savedImageDialog').close(); if (imageOpener?.isConnected) imageOpener.focus(); imageOpener = null; }
+function resetMagnifier() {
+  const img = $('savedImageLarge');
+  img.classList?.toggle('is-magnified', false);
+  if (img.style) img.style.transformOrigin = '50% 50%';
+}
+function closeImage() { resetMagnifier(); if ($('savedImageDialog').open) $('savedImageDialog').close(); if (imageOpener?.isConnected) imageOpener.focus(); imageOpener = null; }
 $('savedImageClose').onclick = closeImage;
 $('savedImageDialog').addEventListener('cancel', event => { event.preventDefault(); closeImage(); });
+$('savedImageDialog').addEventListener('click', event => { if (event.target === $('savedImageDialog')) closeImage(); });
+$('savedImageLarge')?.addEventListener?.('click', event => {
+  const img = $('savedImageLarge');
+  if (typeof img.getBoundingClientRect === 'function' && img.style) {
+    const rect = img.getBoundingClientRect();
+    img.style.transformOrigin = `${((event.clientX - rect.left) / rect.width) * 100}% ${((event.clientY - rect.top) / rect.height) * 100}%`;
+  }
+  img.classList?.toggle('is-magnified');
+});
+$('savedImageLarge')?.addEventListener?.('mousemove', event => {
+  const img = $('savedImageLarge');
+  if (!img.classList?.contains?.('is-magnified') || typeof img.getBoundingClientRect !== 'function' || !img.style) return;
+  const rect = img.getBoundingClientRect();
+  img.style.transformOrigin = `${((event.clientX - rect.left) / rect.width) * 100}% ${((event.clientY - rect.top) / rect.height) * 100}%`;
+});
 function openImage(item, info, opener) {
-  imageOpener = opener; $('savedImageTitle').textContent = `Image for ${item.term}`; $('savedImageLarge').src = `/api/images/${item.id}`;
+  imageOpener = opener; resetMagnifier(); $('savedImageTitle').textContent = `Image for ${item.term}`; $('savedImageLarge').src = `/api/images/${item.id}`;
   $('savedImageLarge').alt = `Illustration for ${item.term}`; $('savedImageDefinition').textContent = item.definition; setCredit($('savedImageCredit'), info);
   $('savedImageDialog').showModal(); $('savedImageClose').focus();
 }
@@ -39,7 +60,7 @@ function draw() {
   for (const item of visible) {
     const card = element('article', undefined, 'saved-card');
     const head = element('div', undefined, 'saved-card-head'); const badge = element('span', item.level, 'level-badge'); const category = element('span', item.kind === 'word' ? 'WORD' : 'PHRASE', 'saved-card-kind'); head.append(badge, category);
-    const remove = element('button', '★ Saved', 'quiet-btn saved-remove'); remove.type = 'button'; remove.setAttribute('aria-label', `Remove ${item.term} from saved cards`); remove.disabled = pending.has(item.id);
+    const remove = element('button', '★ Saved', 'quiet-btn saved-remove is-saved'); remove.type = 'button'; remove.setAttribute('aria-label', `Remove ${item.term} from saved cards`); remove.disabled = pending.has(item.id);
     remove.onclick = async () => { if (pending.has(item.id)) return; const previousPosition = selected().findIndex(card => card.id === item.id); pending.add(item.id); remove.disabled = true; syncReview();
       try { const response = await fetch(`/api/saved/${item.id}`, {method:'DELETE'}); if (!response.ok) throw Error(); saved.delete(item.id); $('savedStatus').textContent = `Removed ${item.term} from saved cards.`; }
       catch (_) { $('savedStatus').textContent = 'Could not remove this card. Please try again.'; }
@@ -47,7 +68,7 @@ function draw() {
     };
     head.append(remove); const title = element('h2', item.term); const definition = element('p', item.definition, 'saved-definition'); const example = element('p', `“${item.example}”`, 'example');
     const art = element('div', undefined, 'saved-image'); const img = element('img'); img.alt = 'Loading image'; img.loading = 'lazy';
-    const zoom = element('button', '⤢', 'zoom-button'); zoom.type = 'button'; zoom.hidden = true; zoom.setAttribute('aria-label', `Enlarge image for ${item.term}`); art.append(img, zoom);
+    const zoom = element('button', undefined, 'zoom-button'); zoom.type = 'button'; zoom.innerHTML = LOUPE_SVG; zoom.hidden = true; zoom.setAttribute('aria-label', `Enlarge image for ${item.term}`); zoom.title = 'Zoom image'; art.append(img, zoom);
     const credit = element('p', undefined, 'image-credit'); credit.hidden = true;
     const listen = element('button', '◖)) Listen', 'quiet-btn saved-listen'); listen.type = 'button'; listen.setAttribute('aria-label', `Hear pronunciation of ${item.term}`);
     listen.onclick = () => { if (!('speechSynthesis' in window)) { $('savedStatus').textContent = 'Speech is not available in this browser.'; return; } window.speechSynthesis.cancel(); const speech = new SpeechSynthesisUtterance(item.term); speech.lang = 'en-US'; window.speechSynthesis.speak(speech); };
@@ -56,7 +77,12 @@ function draw() {
       const response = await fetch(`/api/images/${item.id}/availability`, {cache:'no-store'}); if (!response.ok) throw Error(); const info = await response.json();
       if (thisGeneration !== generation || !card.isConnected) return;
       img.src = `/api/images/${item.id}`; img.alt = info.available ? `Illustration for ${item.term}` : 'No image available';
-      if (info.available) { zoom.hidden = false; zoom.onclick = () => openImage(item, info, zoom); setCredit(credit, info); }
+      if (info.available) {
+        const open = event => { event?.stopPropagation?.(); openImage(item, info, zoom); };
+        art.classList?.toggle('is-zoomable', true);
+        img.onclick = open;
+        zoom.hidden = false; zoom.onclick = open; setCredit(credit, info);
+      }
     } catch (_) { if (thisGeneration === generation && card.isConnected) img.alt = 'Image unavailable'; } });
   }
   // Limit concurrent S3 metadata requests when many cards are saved.
