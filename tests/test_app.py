@@ -8,7 +8,7 @@ def test_catalog_and_save_persist(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DB_PATH", tmp_path / "test.db")
     client = TestClient(main.app)
     items = client.get('/api/items').json()
-    assert {item['level'] for item in items} == {'A2', 'B1', 'B2', 'C1'}
+    assert {item['level'] for item in items} == {'B1', 'B2', 'C1', 'C2'}
     assert {item['kind'] for item in items} == {'word', 'phrase'}
     assert len({item['id'] for item in items}) == len(items)
     assert all(item['definition'] and item['example'] for item in items)
@@ -119,12 +119,12 @@ def test_study_page_and_image_fallback_priority(tmp_path, monkeypatch):
 
 def test_expanded_collection_and_original_illustrations():
     from collections import Counter
-    assert Counter(item['kind'] for item in main.ITEMS) == {'word': 150, 'phrase': 150}
-    assert len({item['id'] for item in main.ITEMS}) == 300
-    assert len({(item['kind'], item['term'].casefold()) for item in main.ITEMS}) == 300
-    assert {item['id'] for item in main.ITEMS} == set(range(1, 301))
-    assert all(item['definition'] and item['example'] and item['level'] in {'A2', 'B1', 'B2', 'C1'} for item in main.ITEMS)
-    for topic in ('it', 'everyday'):
+    assert Counter(item['kind'] for item in main.ITEMS) == {'word': 200, 'phrase': 200}
+    assert len({item['id'] for item in main.ITEMS}) == 400
+    assert len({(item['kind'], item['term'].casefold()) for item in main.ITEMS}) == 400
+    assert {item['id'] for item in main.ITEMS} == set(range(1, 401))
+    assert all(item['definition'] and item['example'] and item['level'] in {'B1', 'B2', 'C1', 'C2'} for item in main.ITEMS)
+    for topic in ('it', 'ai', 'everyday'):
         assert {'word', 'phrase'} <= {item['kind'] for item in main.ITEMS if item['topic'] == topic}
     images = main.ROOT / 'static' / 'card-images'
     assert all((images / f'{i}.jpg').is_file() for i in list(range(1, 28)) + [230, 242, 247, 248])
@@ -160,10 +160,10 @@ def test_welcome_and_setup_keep_navigation_and_controls():
 def test_ielts_collection():
     from collections import Counter
     items = [item for item in main.ITEMS if item['topic'] == 'ielts']
-    assert len(items) == 100
-    assert {item['id'] for item in items} == set(range(201, 301))
-    assert Counter(item['kind'] for item in items) == {'word': 50, 'phrase': 50}
-    assert {item['level'] for item in items} == {'B2', 'C1'}
+    assert len(items) == 150
+    assert {item['id'] for item in items} == set(range(201, 301)) | set(range(351, 401))
+    assert Counter(item['kind'] for item in items) == {'word': 75, 'phrase': 75}
+    assert {item['level'] for item in items} == {'B2', 'C1', 'C2'}
     counts = Counter(skill for item in items for skill in item['skills'])
     assert all(counts[skill] >= 20 for skill in ('speaking', 'reading', 'writing'))
     assert all(item['definition'] and item['example'] and item['skills'] for item in items)
@@ -240,3 +240,14 @@ def test_removing_one_saved_card_preserves_other_favorites(tmp_path, monkeypatch
     assert client.put('/api/saved/2').status_code == 200
     assert client.delete('/api/saved/1').status_code == 200
     assert client.get('/api/saved').json() == {'ids': [2]}
+
+
+def test_all_400_cards_have_photos():
+    import json
+    bundled = {int(p.stem) for p in (main.ROOT / 'static' / 'card-images').glob('*.jpg')}
+    manifest = json.loads((main.ROOT / 'data' / 'commons-prefill.json').read_text(encoding='utf-8'))
+    prefill = {
+        int(k) for k, v in manifest.items()
+        if (main.ROOT / 'static' / 'commons-prefill' / f'{k}.img').is_file() and v.get('metadata', {}).get('title')
+    }
+    assert (bundled | prefill) == set(range(1, 401))

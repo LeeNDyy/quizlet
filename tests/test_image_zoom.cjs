@@ -24,5 +24,17 @@ vm.runInContext(`items=[{id:1,term:'curious',definition:'Wanting to learn',examp
   available=true; source='commons'; vm.runInContext('render()',context); await new Promise(resolve=>setImmediate(resolve)); assert.equal(node('previewZoom').hidden,false); assert.equal(node('previewFind').hidden,false); assert.equal(node('previewFind').textContent,'Change image');
   source='upload'; vm.runInContext('render()',context); await new Promise(resolve=>setImmediate(resolve)); assert.equal(node('previewFind').hidden,true);
   node('previewZoom').onclick(); assert.equal(node('imageDialog').open,true); node('imageClose').onclick(); assert.equal(node('previewZoom').focused,true);
+  // Direct image click opens zoom without flipping the study card.
+  node('previewArt').id='previewArt'; available=true; source='bundled';
+  vm.runInContext('render()',context); await new Promise(resolve=>setImmediate(resolve));
+  node('previewArt').onclick({stopPropagation(){}});
+  assert.equal(node('imageDialog').open,true);
+  node('imageDialog').listeners.click({target:node('imageDialog')});
+  assert.equal(node('imageDialog').open,false);
+  let stopped=false;
+  node('studyZoom').hidden=false; node('studyZoom').onclick=()=>{ node('imageDialog').open=true; };
+  node('studyBackFace').hidden=false;
+  node('revealPractice').onclick({target:{closest:sel=>sel==='.study-art'?{}:null}, stopPropagation(){stopped=true}});
+  assert.equal(stopped,true); assert.equal(node('imageDialog').open,true); assert.equal(node('studyBackFace').hidden,false);
   console.log('Zoom, Escape, focus, no-image state and independent study flip passed');
 })().catch(err=>{console.error(err);process.exitCode=1});
