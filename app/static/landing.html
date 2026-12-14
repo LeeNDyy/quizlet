@@ -1,3 +1,230 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10111c"><title>Afterword — practise English</title><link rel="stylesheet" href="/static/style.css"></head>
-<body class="welcome-page"><div class="shell"><header><a class="brand" href="/" aria-label="Afterword home"><span class="brand-icon">a<span>.</span></span> afterword<span class="brand-dot">.</span></a><nav class="welcome-nav" aria-label="Main navigation"><a href="/saved">Saved words</a><a href="/setup">Start learning <span aria-hidden="true">↗</span></a></nav></header><main class="welcome-main"><div class="welcome-content"><p class="eyebrow">ENGLISH, A LITTLE AT A TIME</p><h1>Make the words<br><em>yours.</em></h1><p class="welcome-copy">Build confidence with useful words and phrases, one card at a time.</p><a class="welcome-cta" href="/setup">Choose your practice <span aria-hidden="true">→</span></a><p class="welcome-footnote">300 original practice cards · Saved cards stay on this device</p></div><div class="welcome-visual" aria-hidden="true"><div class="visual-card visual-card-back"></div><div class="visual-card visual-card-front"><span class="visual-label">A NEW WORD</span><span class="visual-word">curious<span>.</span></span><span class="visual-bottom">A LITTLE PRACTICE, EVERY DAY <b>↗</b></span></div></div></main><footer><span>AFTERWORD</span><span>Original practice content · Levels are approximate</span></footer></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a092d">
+  <title>Afterword</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="welcome-page">
+  <div class="shell">
+    <header>
+      <a class="brand" href="/" aria-label="Afterword home">Afterword</a>
+      <nav class="welcome-nav" aria-label="Main navigation">
+        <a href="/setup">All cards</a>
+        <a href="/saved" id="welcomeSavedLink">Saved</a>
+      </nav>
+    </header>
+
+    <main class="welcome-main">
+      <div class="welcome-content">
+        <h1>English flashcards</h1>
+        <p class="welcome-copy">400 B1–C2 words and phrases across Everyday, IT, AI, and IELTS.</p>
+
+        <div class="quick-entry" aria-label="Quick start">
+          <div id="quickTopics" class="quick-pills" role="group" aria-label="Topic">
+            <button type="button" class="active" data-topic="all" aria-pressed="true">All</button>
+            <button type="button" data-topic="everyday" aria-pressed="false">Everyday</button>
+            <button type="button" data-topic="it" aria-pressed="false">IT</button>
+            <button type="button" data-topic="ai" aria-pressed="false">AI</button>
+            <button type="button" data-topic="ielts" aria-pressed="false">IELTS</button>
+          </div>
+
+          <div class="quick-bottom">
+            <div id="quickModes" class="mode-segment" role="group" aria-label="Mode">
+              <button type="button" class="active" data-mode="flash" aria-pressed="true">Flashcards</button>
+              <button type="button" data-mode="write" aria-pressed="false">Write</button>
+            </div>
+            <button id="quickStartBtn" class="primary-btn" type="button">Start</button>
+          </div>
+        </div>
+
+        <div class="welcome-links">
+          <a href="/setup" class="text-link">Browse &amp; filter</a>
+          <a href="/saved" class="text-link">Saved cards</a>
+        </div>
+      </div>
+
+      <div class="welcome-visual">
+        <div class="visual-deck">
+          <div id="demoCard" class="demo-card" role="button" tabindex="0" aria-pressed="false" aria-label="Flip preview flashcard">
+            <div class="demo-card-inner">
+              <div class="demo-face demo-front">
+                <div class="demo-top">
+                  <span id="demoLevel" class="level-badge">C2</span>
+                  <button id="demoSpeak" class="icon-btn" type="button" aria-label="Listen" title="Listen">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  </button>
+                </div>
+                <div class="demo-center">
+                  <span id="demoWord" class="visual-word">curious</span>
+                </div>
+                <div class="demo-bottom">
+                  <span>Click card to flip</span>
+                </div>
+              </div>
+
+              <div class="demo-face demo-back">
+                <div class="demo-top">
+                  <span id="demoBackTerm" class="demo-back-term">pragmatic</span>
+                  <span id="demoBackLevel" class="level-badge">C2</span>
+                </div>
+                <div class="demo-back-body">
+                  <div class="demo-back-text">
+                    <p id="demoDef" class="demo-def">Wanting to learn or know more about something.</p>
+                    <p id="demoEx" class="demo-ex">“Mina was curious about the little shop on her street.”</p>
+                  </div>
+                  <div id="demoArt" class="demo-art is-zoomable" role="button" tabindex="0" aria-label="Enlarge preview image" title="Zoom">
+                    <img id="demoImg" src="/api/images/1" alt="Illustration for curious">
+                    <span class="loupe-pill" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                    </span>
+                  </div>
+                </div>
+                <div class="demo-bottom">
+                  <span>Click image to zoom</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-controls">
+          <button id="demoPrev" type="button" class="nav-arrow-btn" aria-label="Previous card">←</button>
+          <span id="demoCounter" class="demo-counter">1 / 5</span>
+          <button id="demoNext" type="button" class="nav-arrow-btn" aria-label="Next card">→</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="demoImageDialog" class="image-dialog" aria-labelledby="demoImageTitle">
+    <div class="image-dialog-panel">
+      <div class="image-dialog-header">
+        <h2 id="demoImageTitle">Card image</h2>
+        <button id="demoImageClose" class="quiet-btn" type="button">Close ✕</button>
+      </div>
+      <div class="zoom-stage">
+        <img id="demoZoomImg" alt="">
+      </div>
+      <p id="demoImageDesc"></p>
+    </div>
+  </dialog>
+
+  <script>
+    (() => {
+      const showcase = [
+        {id: 302, term: 'pragmatic', level: 'C2', definition: 'Dealing with problems sensibly and realistically rather than theoretically.', example: 'She took a pragmatic view of the merger and focused on retaining key talent.'},
+        {id: 15, term: 'debug', level: 'B2', definition: 'To find and fix problems in software.', example: 'We debugged the app after the button stopped working.'},
+        {id: 20, term: 'hallucination', level: 'C1', definition: 'An output from an AI system that presents invented information as fact.', example: 'The made-up reference was an AI hallucination.'},
+        {id: 377, term: 'shed light on', level: 'C2', definition: 'To clarify or reveal new information about a complex or poorly understood subject.', example: 'Long-term sleep studies have shed light on how adolescents process stress.'},
+        {id: 10, term: 'resilient', level: 'C1', definition: 'Able to recover or adapt after difficulty.', example: 'The resilient community rebuilt its garden after the storm.'},
+      ];
+      let idx = 0, flipped = false, selectedTopic = 'all', selectedMode = 'flash';
+      const $ = id => document.getElementById(id);
+
+      function renderDemo() {
+        const c = showcase[idx];
+        $('demoLevel').textContent = c.level;
+        $('demoBackLevel').textContent = c.level;
+        $('demoWord').textContent = c.term;
+        $('demoBackTerm').textContent = c.term;
+        $('demoDef').textContent = c.definition;
+        $('demoEx').textContent = `“${c.example}”`;
+        $('demoImg').src = `/api/images/${c.id}`;
+        $('demoImg').alt = `Illustration for ${c.term}`;
+        $('demoCounter').textContent = `${idx + 1} / ${showcase.length}`;
+        $('demoCard').classList.toggle('is-flipped', flipped);
+        $('demoCard').setAttribute('aria-pressed', String(flipped));
+      }
+
+      function toggleDemoFlip() { flipped = !flipped; renderDemo(); }
+
+      $('demoCard').addEventListener('click', e => {
+        if (e.target.closest('#demoSpeak') || e.target.closest('#demoArt')) return;
+        toggleDemoFlip();
+      });
+      $('demoCard').addEventListener('keydown', e => {
+        if (e.target.closest('#demoSpeak') || e.target.closest('#demoArt')) return;
+        if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggleDemoFlip(); }
+      });
+      $('demoPrev').onclick = () => { idx = (idx - 1 + showcase.length) % showcase.length; flipped = false; renderDemo(); };
+      $('demoNext').onclick = () => { idx = (idx + 1) % showcase.length; flipped = false; renderDemo(); };
+      $('demoSpeak').onclick = e => {
+        e.stopPropagation();
+        if (!('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(showcase[idx].term);
+        u.lang = 'en-US';
+        window.speechSynthesis.speak(u);
+      };
+
+      function openDemoZoom() {
+        const c = showcase[idx];
+        $('demoImageTitle').textContent = c.term;
+        $('demoZoomImg').src = `/api/images/${c.id}`;
+        $('demoZoomImg').alt = `Illustration for ${c.term}`;
+        $('demoZoomImg').classList.remove('is-magnified');
+        $('demoZoomImg').style.transformOrigin = '50% 50%';
+        $('demoImageDesc').textContent = c.definition;
+        $('demoImageDialog').showModal();
+        $('demoImageClose').focus();
+      }
+      function closeDemoZoom() {
+        $('demoZoomImg').classList.remove('is-magnified');
+        if ($('demoImageDialog').open) $('demoImageDialog').close();
+        $('demoArt').focus();
+      }
+      $('demoArt').onclick = e => { e.stopPropagation(); openDemoZoom(); };
+      $('demoArt').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); openDemoZoom(); } };
+      $('demoImageClose').onclick = closeDemoZoom;
+      $('demoImageDialog').addEventListener('click', e => { if (e.target === $('demoImageDialog')) closeDemoZoom(); });
+      $('demoImageDialog').addEventListener('cancel', e => { e.preventDefault(); closeDemoZoom(); });
+      $('demoZoomImg').addEventListener('click', e => {
+        const img = $('demoZoomImg');
+        const rect = img.getBoundingClientRect();
+        img.style.transformOrigin = `${((e.clientX - rect.left) / rect.width) * 100}% ${((e.clientY - rect.top) / rect.height) * 100}%`;
+        img.classList.toggle('is-magnified');
+      });
+      $('demoZoomImg').addEventListener('mousemove', e => {
+        const img = $('demoZoomImg');
+        if (!img.classList.contains('is-magnified')) return;
+        const rect = img.getBoundingClientRect();
+        img.style.transformOrigin = `${((e.clientX - rect.left) / rect.width) * 100}% ${((e.clientY - rect.top) / rect.height) * 100}%`;
+      });
+
+      $('quickTopics').addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return;
+        selectedTopic = b.dataset.topic;
+        $('quickTopics').querySelectorAll('button').forEach(btn => {
+          const on = btn === b; btn.classList.toggle('active', on); btn.setAttribute('aria-pressed', String(on));
+        });
+      });
+      $('quickModes').addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return;
+        selectedMode = b.dataset.mode;
+        $('quickModes').querySelectorAll('button').forEach(btn => {
+          const on = btn === b; btn.classList.toggle('active', on); btn.setAttribute('aria-pressed', String(on));
+        });
+      });
+      $('quickStartBtn').onclick = () => {
+        try {
+          sessionStorage.setItem('afterword-study', JSON.stringify({
+            level: 'all', type: 'all', topic: selectedTopic, skill: 'all', count: '10', review: false, mode: selectedMode
+          }));
+        } catch (_) {}
+        window.location.assign('/study');
+      };
+
+      fetch('/api/saved').then(r => r.ok ? r.json() : null).then(d => {
+        if (d && Array.isArray(d.ids) && d.ids.length) {
+          $('welcomeSavedLink').textContent = `Saved (${d.ids.length})`;
+        }
+      }).catch(() => {});
+
+      renderDemo();
+    })();
+  </script>
+</body>
+</html>

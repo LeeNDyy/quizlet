@@ -1,8 +1,177 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10111c"><title>Afterword — words worth keeping</title><link rel="stylesheet" href="/static/style.css"><script src="/static/practice.js" defer></script><script src="/static/app.js" defer></script></head>
-<body><div class="shell"><header><a class="brand" href="/" aria-label="Afterword home"><span class="brand-icon">a<span>.</span></span> afterword<span class="brand-dot">.</span></a><nav aria-label="Main navigation"><button id="browseTab" class="nav-active" aria-pressed="true">Explore</button><button id="reviewTab" aria-pressed="false">My words <span id="savedCount">0</span></button><a class="nav-saved-link" href="/saved">Saved library ↗</a></nav></header>
-<main><section class="workspace" aria-label="Vocabulary cards"><div class="section-heading"><div><p class="eyebrow">YOUR PRACTICE</p><h2 id="sectionTitle">Explore the collection <span>↗</span></h2></div><p id="collectionCount">A small collection for curious minds.</p></div><div class="filters"><div class="filter-group"><span class="filter-label">LEVEL</span><div id="levelFilters" class="pills" aria-label="Filter by level"><button class="active" data-level="all" aria-pressed="true">All levels</button><button data-level="A2" aria-pressed="false">A2</button><button data-level="B1" aria-pressed="false">B1</button><button data-level="B2" aria-pressed="false">B2</button><button data-level="C1" aria-pressed="false">C1</button></div></div><div class="filter-group type-group"><span class="filter-label">SHOW</span><div id="typeFilters" class="pills" aria-label="Filter by type"><button class="active" data-type="all" aria-pressed="true">All</button><button data-type="word" aria-pressed="false">Words</button><button data-type="phrase" aria-pressed="false">Phrases</button></div></div></div>
-<div class="extra-filters"><label>TOPIC <select id="topicFilter"><option value="all">All topics</option><option value="it">IT</option><option value="ai">AI</option><option value="ielts">IELTS</option><option value="everyday">Everyday English</option></select></label><label id="ieltsSkillGroup" hidden>IELTS SKILL <select id="ieltsSkill"><option value="all">All skills</option><option value="speaking">Speaking</option><option value="reading">Reading</option><option value="writing">Writing</option></select></label><label>CARDS IN SET <select id="countFilter"><option value="all">All matching</option><option value="5">5 cards</option><option value="10" selected>10 cards</option><option value="20">20 cards</option></select></label></div>
-<p id="ieltsNote" class="practice-note" hidden>Original IELTS-oriented practice, not official IELTS material. Levels are approximate; use language appropriate to the task.</p><div class="practice-launch"><label>MODE <select id="practiceMode"><option value="flash">Flashcards</option><option value="write">Writing &amp; forms</option></select></label><button id="startPractice" class="flip-btn">Start practice →</button><span>Session results stay in this tab</span></div>
-<dialog id="studyDialog" class="study-dialog" aria-labelledby="studyDialogTitle"><div id="practiceArea" class="practice-area" hidden><div class="practice-top"><div><h2 id="studyDialogTitle" class="visually-hidden">Practice session</h2><span id="practiceProgress"></span></div><button id="exitPractice" class="quiet-btn" type="button">Close ✕</button></div><div id="practiceStatus" role="status" aria-live="polite"></div><div id="practiceBody"></div></div></dialog><dialog id="imageDialog" class="image-dialog" aria-labelledby="imageDialogTitle"><div class="image-dialog-panel"><div class="image-dialog-header"><h2 id="imageDialogTitle">Card image</h2><button id="imageClose" class="quiet-btn" type="button">Close ✕</button></div><img id="zoomImage" alt=""><p id="imageDescription"></p><p id="imageCredit" class="image-credit" hidden></p></div></dialog><dialog id="commonsDialog" class="commons-dialog" aria-labelledby="commonsTitle"><div class="commons-panel"><div class="image-dialog-header"><h2 id="commonsTitle">Find an image</h2><button id="commonsClose" class="quiet-btn" type="button">Close ✕</button></div><p class="practice-note">Choose a relevant image. Wikimedia Commons results may not match the meaning of the word.</p><div id="commonsStatus" role="status" aria-live="polite"></div><div id="commonsResults" class="commons-results"></div></div></dialog>
-<div id="status" role="status" aria-live="polite"></div><div id="cardArea"><div class="card-layout"><div class="card-main"><div class="card-meta"><span id="cardLevel" class="level-badge"></span><span id="cardKind"></span><button id="saveBtn" class="save-btn" aria-pressed="false" aria-label="Save card">☆ <span>Save word</span></button></div><div class="card-content"><p id="cardPrompt" class="card-prompt">THE WORD IS</p><div id="front"><h3 id="term"></h3><button id="speakBtn" class="speak" aria-label="Hear pronunciation">◖)) <span>Listen</span></button></div><div id="back" hidden><h3 id="backTerm"></h3><p class="definition-label">DEFINITION</p><p id="definition" class="definition"></p><p class="definition-label">IN CONTEXT</p><p id="example" class="example"></p></div></div><div class="card-bottom"><button id="flipBtn" class="flip-btn">↻ &nbsp; Flip card</button><label class="upload-label">＋ Add JPEG <input id="imageUpload" type="file" accept="image/jpeg" class="visually-hidden"></label></div></div><div class="card-art"><img src="/static/illustration.svg" alt="Card illustration or notice that no image is available" onerror="this.hidden=true"><button id="previewZoom" class="zoom-button" type="button" aria-label="Enlarge card image" hidden>⤢</button></div></div><div class="preview-image-actions"><button id="previewFind" class="secondary-btn" type="button" hidden>Find image</button><p id="previewCredit" class="image-credit" hidden></p></div><div class="card-navigation"><span id="progress"></span><div><button id="prevBtn" aria-label="Previous card">←</button><button id="nextBtn" aria-label="Next card">→</button></div></div></div><div id="empty" class="empty" hidden></div></section><footer><a href="/">← Welcome</a><span>Original practice content · Levels are approximate</span></footer></main></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a092d">
+  <title>Afterword</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/practice.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="/" aria-label="Afterword home">Afterword</a>
+      <nav aria-label="Main navigation">
+        <button id="browseTab" class="nav-active" aria-pressed="true">All cards</button>
+        <button id="reviewTab" aria-pressed="false">Saved <span id="savedCount">0</span></button>
+        <a class="nav-saved-link" href="/saved">Library</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="workspace" aria-label="Vocabulary cards">
+        <div class="section-heading">
+          <h2 id="sectionTitle">All cards</h2>
+          <p id="collectionCount"></p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="controls-row">
+            <select id="topicFilter" aria-label="Topic">
+              <option value="all">All topics</option>
+              <option value="it">IT</option>
+              <option value="ai">AI</option>
+              <option value="ielts">IELTS</option>
+              <option value="everyday">Everyday</option>
+            </select>
+
+            <span id="ieltsSkillGroup" hidden>
+              <select id="ieltsSkill" aria-label="IELTS skill">
+                <option value="all">All skills</option>
+                <option value="speaking">Speaking</option>
+                <option value="reading">Reading</option>
+                <option value="writing">Writing</option>
+              </select>
+            </span>
+
+            <div id="levelFilters" class="pills" aria-label="Filter by level">
+              <button class="active" data-level="all" aria-pressed="true">All</button>
+              <button data-level="B1" aria-pressed="false">B1</button>
+              <button data-level="B2" aria-pressed="false">B2</button>
+              <button data-level="C1" aria-pressed="false">C1</button>
+              <button data-level="C2" aria-pressed="false">C2</button>
+            </div>
+
+            <div id="typeFilters" class="pills pills-segment" aria-label="Filter by type">
+              <button class="active" data-type="all" aria-pressed="true">All</button>
+              <button data-type="word" aria-pressed="false">Words</button>
+              <button data-type="phrase" aria-pressed="false">Phrases</button>
+            </div>
+          </div>
+
+          <div class="controls-row controls-launch">
+            <select id="countFilter" aria-label="Cards in set">
+              <option value="all">All matching</option>
+              <option value="5">5 cards</option>
+              <option value="10" selected>10 cards</option>
+              <option value="20">20 cards</option>
+            </select>
+            <select id="practiceMode" aria-label="Practice mode">
+              <option value="flash">Flashcards</option>
+              <option value="write">Write</option>
+            </select>
+            <button id="startPractice" class="primary-btn">Start</button>
+          </div>
+        </div>
+
+        <p id="ieltsNote" class="subtle-note" hidden>Practice IELTS set (approximate B2–C2).</p>
+
+        <dialog id="studyDialog" class="study-dialog" aria-labelledby="studyDialogTitle">
+          <div id="practiceArea" class="practice-area" hidden>
+            <div class="practice-top">
+              <div>
+                <h2 id="studyDialogTitle" class="visually-hidden">Practice session</h2>
+                <span id="practiceProgress"></span>
+              </div>
+              <div id="studyCounters" class="study-counters" aria-live="polite"></div>
+              <button id="exitPractice" class="quiet-btn" type="button">Close ✕</button>
+            </div>
+            <div class="study-progress-track" aria-hidden="true"><div id="studyProgressBar" class="study-progress-fill"></div></div>
+            <div id="practiceStatus" role="status" aria-live="polite"></div>
+            <div id="practiceBody"></div>
+          </div>
+        </dialog>
+
+        <dialog id="imageDialog" class="image-dialog" aria-labelledby="imageDialogTitle">
+          <div class="image-dialog-panel">
+            <div class="image-dialog-header">
+              <h2 id="imageDialogTitle">Card image</h2>
+              <button id="imageClose" class="quiet-btn" type="button">Close ✕</button>
+            </div>
+            <div class="zoom-stage">
+              <img id="zoomImage" alt="">
+            </div>
+            <p id="imageDescription"></p>
+            <p id="imageCredit" class="image-credit" hidden></p>
+          </div>
+        </dialog>
+
+        <dialog id="commonsDialog" class="commons-dialog" aria-labelledby="commonsTitle">
+          <div class="commons-panel">
+            <div class="image-dialog-header">
+              <h2 id="commonsTitle">Find an image</h2>
+              <button id="commonsClose" class="quiet-btn" type="button">Close ✕</button>
+            </div>
+            <div id="commonsStatus" role="status" aria-live="polite"></div>
+            <div id="commonsResults" class="commons-results"></div>
+          </div>
+        </dialog>
+
+        <div id="status" role="status" aria-live="polite"></div>
+
+        <div id="cardArea">
+          <div id="previewCardLayout" class="card-layout">
+            <div class="card-main">
+              <div class="card-meta">
+                <span id="cardLevel" class="level-badge"></span>
+                <span id="cardKind" class="card-kind"></span>
+                <button id="speakBtn" class="icon-btn" aria-label="Hear pronunciation" title="Listen">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                </button>
+                <button id="saveBtn" class="save-btn" aria-pressed="false" aria-label="Save card">☆</button>
+              </div>
+              <div id="previewCardContent" class="card-content" title="Click to flip">
+                <p id="cardPrompt" class="visually-hidden">THE WORD IS</p>
+                <div id="front">
+                  <h3 id="term"></h3>
+                </div>
+                <div id="back" hidden>
+                  <h3 id="backTerm"></h3>
+                  <p id="definition" class="definition"></p>
+                  <p id="example" class="example"></p>
+                </div>
+              </div>
+              <div class="card-bottom">
+                <button id="flipBtn" class="secondary-btn">Flip</button>
+                <div class="card-img-tools">
+                  <button id="previewFind" class="quiet-btn" type="button" hidden>Change image</button>
+                  <label class="quiet-btn upload-label">Upload JPEG <input id="imageUpload" type="file" accept="image/jpeg" class="visually-hidden"></label>
+                </div>
+              </div>
+            </div>
+
+            <div id="previewArt" class="card-art">
+              <img src="/static/illustration.svg" alt="Card illustration" onerror="this.hidden=true">
+              <button id="previewZoom" class="zoom-button" type="button" aria-label="Enlarge card image" title="Zoom" hidden>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="card-navigation">
+            <button id="prevBtn" class="nav-arrow-btn" aria-label="Previous card">←</button>
+            <span id="progress"></span>
+            <button id="nextBtn" class="nav-arrow-btn" aria-label="Next card">→</button>
+          </div>
+
+          <p id="previewCredit" class="image-credit preview-credit" hidden></p>
+        </div>
+
+        <div id="empty" class="empty" hidden></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
